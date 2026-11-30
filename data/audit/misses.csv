@@ -1,0 +1,11 @@
+week,league,match_id,home_id,away_id,home_goals,away_goals,chance_given,surprise,tags,all_unanswered_share
+2026-11-30,LaLiga,LaLiga_2627_real_madrid_alaves,real_madrid,alaves,1,2,0.09812075984680944,2.3215563155654797,"red card, team news unanswered, upset",1.0
+2026-11-30,EPL,EPL_2627_brighton_newcastle,brighton,newcastle,0,1,0.21232935610405096,1.5496166433176362,team news unanswered,1.0
+2026-11-30,LaLiga,LaLiga_2627_levante_racing_santander,levante,racing_santander,1,3,0.22250717794554833,1.502795917466768,team news unanswered,1.0
+2026-11-30,EPL,EPL_2627_crystal_palace_hull,crystal_palace,hull,2,3,0.22325212902310188,1.4994535227733439,team news unanswered,1.0
+2026-11-30,LaLiga,LaLiga_2627_real_betis_rayo_vallecano,real_betis,rayo_vallecano,0,1,0.2373957111559687,1.4380268628671113,team news unanswered,1.0
+2026-11-30,EPL,EPL_2627_ipswich_aston_villa,ipswich,aston_villa,2,2,0.24918192110654042,1.3895720424271158,team news unanswered,1.0
+2026-11-30,EPL,EPL_2627_man_united_brentford,man_united,brentford,0,4,0.25379036668228855,1.3712466807567703,team news unanswered,1.0
+2026-11-30,LaLiga,LaLiga_2627_real_sociedad_sevilla,real_sociedad,sevilla,2,4,0.2560682933086965,1.3623110993424647,team news unanswered,1.0
+2026-11-30,EPL,EPL_2627_everton_liverpool,everton,liverpool,1,1,0.2651549690210045,1.3274408351597209,team news unanswered,1.0
+2026-11-30,LaLiga,LaLiga_2627_levante_elche,levante,elche,1,1,0.26694621603519453,1.3207080789436931,team news unanswered,1.0
