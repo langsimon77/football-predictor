@@ -1498,3 +1498,15 @@
   threat_out: false
   source: 'Issue #55'
   used_at_utc: 2026-11-29T07:58Z
+- question: EPL_2627_coventry_ipswich:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #58'
+  used_at_utc: 2026-11-30T09:01Z
+- question: EPL_2627_coventry_ipswich:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #58'
+  used_at_utc: 2026-11-30T09:01Z
