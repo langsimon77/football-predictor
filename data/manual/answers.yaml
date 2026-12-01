@@ -1510,3 +1510,123 @@
   threat_out: false
   source: 'Issue #58'
   used_at_utc: 2026-11-30T09:01Z
+- question: EPL_2627_aston_villa_everton:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_aston_villa_everton:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_bournemouth_brighton:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_bournemouth_brighton:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_brentford_arsenal:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_brentford_arsenal:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_chelsea_crystal_palace:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_chelsea_crystal_palace:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_hull_nottm_forest:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_hull_nottm_forest:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_liverpool_sunderland:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_liverpool_sunderland:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_man_city_leeds:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_man_city_leeds:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_newcastle_man_united:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: EPL_2627_newcastle_man_united:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: LaLiga_2627_barcelona_atletico_madrid:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: LaLiga_2627_barcelona_atletico_madrid:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: LaLiga_2627_real_sociedad_real_madrid:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
+- question: LaLiga_2627_real_sociedad_real_madrid:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #61'
+  used_at_utc: 2026-12-01T03:11Z
