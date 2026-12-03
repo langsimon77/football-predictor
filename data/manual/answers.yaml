@@ -1642,3 +1642,15 @@
   threat_out: false
   source: 'Issue #63'
   used_at_utc: 2026-12-02T03:29Z
+- question: LaLiga_2627_alaves_espanyol:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #66'
+  used_at_utc: 2026-12-03T08:11Z
+- question: LaLiga_2627_alaves_espanyol:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #66'
+  used_at_utc: 2026-12-03T08:11Z
