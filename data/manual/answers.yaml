@@ -1774,3 +1774,87 @@
   threat_out: false
   source: 'Issue #67'
   used_at_utc: 2026-12-04T01:30Z
+- question: EPL_2627_everton_fulham:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: EPL_2627_everton_fulham:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: EPL_2627_newcastle_sunderland:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: EPL_2627_newcastle_sunderland:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: EPL_2627_tottenham_arsenal:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: EPL_2627_tottenham_arsenal:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_athletic_bilbao_real_madrid:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_athletic_bilbao_real_madrid:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_atletico_madrid_real_betis:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_atletico_madrid_real_betis:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_getafe_valencia:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_getafe_valencia:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_osasuna_elche:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_osasuna_elche:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #68'
+  used_at_utc: 2026-12-05T08:28Z
