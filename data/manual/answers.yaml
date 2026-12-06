@@ -1858,3 +1858,15 @@
   threat_out: false
   source: 'Issue #68'
   used_at_utc: 2026-12-05T08:28Z
+- question: LaLiga_2627_sevilla_malaga:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #70'
+  used_at_utc: 2026-12-06T08:13Z
+- question: LaLiga_2627_sevilla_malaga:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #70'
+  used_at_utc: 2026-12-06T08:13Z
