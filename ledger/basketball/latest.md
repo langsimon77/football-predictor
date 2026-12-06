@@ -1,6 +1,6 @@
-# Basketball: 2026-12-06 10:56 UTC
+# Basketball: 2026-12-06 22:05 UTC
 
 Model `bb_b1_v1` (B1 and B5 settings; reports/basketball_b1_backtest_2026_10.md, reports/basketball_more_leagues_2026_11.md). EuroLeague: winner, handicap, total points. NBL: winner. ACB: winner, handicap. LBA and ABA: handicap, total points (dates only, no tip-off times).
 
-- Games locked so far: 140 (17 late)
+- Games locked so far: 144 (17 late)
 - Upcoming games this season without a published tip-off time: 9
