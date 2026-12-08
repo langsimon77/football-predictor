@@ -1,6 +1,6 @@
-# Champions League: 2026-12-07 09:05 UTC
+# Champions League: 2026-12-08 02:42 UTC
 
 Model `club_dc_v1` (passed its pre-registered test, `reports/ucl_backtest_2026_10.md`). Markets: home, draw, away and goal lines.
 
-- Matches locked so far: 63
-- Fit: 17986 results, 601 clubs, converged True
+- Matches locked so far: 72
+- Fit: 18003 results, 600 clubs, converged True
