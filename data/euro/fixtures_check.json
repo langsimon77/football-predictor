@@ -1,14 +1,14 @@
 {
- "run_date": "2026-12-09",
+ "run_date": "2026-12-10",
  "wikipedia_entries": 252,
  "results": {
   "verified": 54,
-  "unverified": 108,
+  "unverified": 144,
   "conflicts": []
  },
  "upcoming": {
   "verified": 0,
-  "unverified": 54,
-  "time_unconfirmed": 54
+  "unverified": 18,
+  "time_unconfirmed": 18
  }
 }
