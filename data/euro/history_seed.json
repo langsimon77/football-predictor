@@ -6,28 +6,28 @@
 "a": "Getafe",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Ajax win",
-"p": 0.4347,
+"p": 0.4352,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G<2.5",
 "label": "Under 2.5 goals",
-"p": 0.6047,
+"p": 0.6045,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "NoBTTS",
 "label": "Both score: no",
-"p": 0.547,
+"p": 0.5469,
 "result": null
 }
 ],
@@ -41,28 +41,28 @@
 "a": "Lincoln Red Imps",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Monaco win",
-"p": 0.8982,
+"p": 0.8981,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.8157,
+"p": 0.8149,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "NoBTTS",
 "label": "Both score: no",
-"p": 0.6199,
+"p": 0.6209,
 "result": null
 }
 ],
@@ -76,28 +76,28 @@
 "a": "Mj\u00e4llby AIF",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Atalanta win",
-"p": 0.7594,
+"p": 0.7592,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.5934,
+"p": 0.5923,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "NoBTTS",
 "label": "Both score: no",
-"p": 0.5564,
+"p": 0.5573,
 "result": null
 }
 ],
@@ -111,28 +111,28 @@
 "a": "Sint-Truiden",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "A",
 "label": "Sint-Truiden win",
-"p": 0.4326,
+"p": 0.4331,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.6232,
+"p": 0.6239,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "BTTS",
 "label": "Both score: yes",
-"p": 0.6411,
+"p": 0.6416,
 "result": null
 }
 ],
@@ -146,28 +146,28 @@
 "a": "Hajduk Split",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Midtjylland win",
-"p": 0.6603,
+"p": 0.6615,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.5672,
+"p": 0.5685,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "BTTS",
 "label": "Both score: yes",
-"p": 0.5033,
+"p": 0.5035,
 "result": null
 }
 ],
@@ -181,21 +181,21 @@
 "a": "KuPS",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Nordsj\u00e6lland win",
-"p": 0.6983,
+"p": 0.6985,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.6773,
+"p": 0.6776,
 "result": null
 },
 {
@@ -216,28 +216,28 @@
 "a": "Kairat",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Twente win",
-"p": 0.7232,
+"p": 0.7234,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G<2.5",
 "label": "Under 2.5 goals",
-"p": 0.509,
+"p": 0.5086,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "NoBTTS",
 "label": "Both score: no",
-"p": 0.6183,
+"p": 0.618,
 "result": null
 }
 ],
@@ -251,28 +251,28 @@
 "a": "Riga",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Borac Banja Luka win",
-"p": 0.4173,
+"p": 0.4184,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G<2.5",
 "label": "Under 2.5 goals",
-"p": 0.5862,
+"p": 0.5866,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "NoBTTS",
 "label": "Both score: no",
-"p": 0.5273,
+"p": 0.5278,
 "result": null
 }
 ],
@@ -286,28 +286,28 @@
 "a": "Trabzonspor",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Red Star Belgrade win",
-"p": 0.5444,
+"p": 0.5452,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.7102,
+"p": 0.7091,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "BTTS",
 "label": "Both score: yes",
-"p": 0.6896,
+"p": 0.6884,
 "result": null
 }
 ],
@@ -321,28 +321,28 @@
 "a": "Iberia 1999",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Jablonec win",
-"p": 0.6893,
+"p": 0.6938,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.5995,
+"p": 0.6032,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "NoBTTS",
 "label": "Both score: no",
-"p": 0.5101,
+"p": 0.5112,
 "result": null
 }
 ],
@@ -356,28 +356,28 @@
 "a": "SC Freiburg",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "A",
 "label": "SC Freiburg win",
-"p": 0.7289,
+"p": 0.7284,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.5994,
+"p": 0.6003,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "NoBTTS",
 "label": "Both score: no",
-"p": 0.541,
+"p": 0.5395,
 "result": null
 }
 ],
@@ -391,28 +391,28 @@
 "a": "AGF",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "A",
 "label": "AGF win",
-"p": 0.5141,
+"p": 0.5147,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.647,
+"p": 0.6477,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "BTTS",
 "label": "Both score: yes",
-"p": 0.6272,
+"p": 0.6274,
 "result": null
 }
 ],
@@ -426,28 +426,28 @@
 "a": "Brann",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Gent win",
-"p": 0.4186,
+"p": 0.417,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.5431,
+"p": 0.5424,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "BTTS",
 "label": "Both score: yes",
-"p": 0.5793,
+"p": 0.5789,
 "result": null
 }
 ],
@@ -461,21 +461,21 @@
 "a": "Heart of Midlothian",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Pafos win",
-"p": 0.4306,
+"p": 0.4303,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G<2.5",
 "label": "Under 2.5 goals",
-"p": 0.5494,
+"p": 0.5496,
 "result": null
 },
 {
@@ -496,28 +496,28 @@
 "a": "Brighton & Hove Albion",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "A",
 "label": "Brighton & Hove Albion win",
-"p": 0.6108,
+"p": 0.611,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.5442,
+"p": 0.5451,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "BTTS",
 "label": "Both score: yes",
-"p": 0.5133,
+"p": 0.514,
 "result": null
 }
 ],
@@ -531,28 +531,28 @@
 "a": "Thun",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "CSKA Sofia win",
-"p": 0.4469,
+"p": 0.4521,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.5274,
+"p": 0.5275,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "BTTS",
 "label": "Both score: yes",
-"p": 0.5626,
+"p": 0.5619,
 "result": null
 }
 ],
@@ -566,28 +566,28 @@
 "a": "Egnatia",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "H",
 "label": "Braga win",
-"p": 0.7455,
+"p": 0.746,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.571,
+"p": 0.5722,
 "result": null
 },
 {
 "mkt": "btts",
 "k": "NoBTTS",
 "label": "Both score: no",
-"p": 0.5786,
+"p": 0.5781,
 "result": null
 }
 ],
@@ -601,21 +601,21 @@
 "a": "Copenhagen",
 "kickoff": "2026-12-17T15:30Z",
 "round": "League phase, matchday 6",
-"locked_at": "2026-12-13T21:08Z",
+"locked_at": "2026-12-15T01:04Z",
 "model_version": "eur-1",
 "calls": [
 {
 "mkt": "result",
 "k": "A",
 "label": "Copenhagen win",
-"p": 0.5074,
+"p": 0.5076,
 "result": null
 },
 {
 "mkt": "goals",
 "k": "G>2.5",
 "label": "Over 2.5 goals",
-"p": 0.5183,
+"p": 0.5184,
 "result": null
 },
 {
