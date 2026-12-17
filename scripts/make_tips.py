@@ -13,8 +13,11 @@ tier, status. Fair odds = 1 / probability; a bet has value only above them.
 from __future__ import annotations
 
 import argparse
+import copy
 import json
+import math
 import sys
+from datetime import date
 from pathlib import Path
 
 import pandas as pd
@@ -116,8 +119,7 @@ def scorecard(c: pd.DataFrame, prim_day: pd.DataFrame, results: pd.DataFrame,
               why: dict, scores: dict[str, str]) -> dict:
     """Yesterday's tips under today's rules, from the forecasts locked before kickoff,
     settled against the results: what we said, the score, won or lost, and promised vs won."""
-    cats = {"top3": tp.top3(c), "bankers": tp.bankers(c), "full_card": tp.full_card(c),
-            "correct_score": tp.correct_scores(prim_day), "diamond": tp.diamond(c)}
+    cats = day_categories(c, prim_day)
     out: dict = {"categories": {}, "accumulators": []}
     for name, df in cats.items():
         st = tp.settle(df, results)
@@ -183,6 +185,130 @@ def reason(rec: dict, fc: dict, record: dict, bb: dict, prod: dict | None = None
         ctx += (f" Tested: {tier}-tier {name} picks won {_pct(t['won'])} of {t['picks']} "
                 f"(promised {_pct(t['promised'])}), 2023/24 to 2025/26.")
     return lead + ctx
+
+
+# Tip history (data/tips/tips_history.json): every finished Juba day's tips by category,
+# chosen once with the rules of the day it was written and then frozen. Later runs only
+# fill in results for picks that were still waiting.
+HISTORY_START = date(2026, 10, 9)        # first day with tip candidates
+LIVE_RULES_FROM = date(2026, 11, 22)     # first daily run under tips_v3; earlier days replayed
+HISTORY_RULE = "tips_v3"
+HISTORY_RULES = {"tips_v3": "football tiers_v1, basketball bb_tiers_v1"}
+CATEGORIES = ("top3", "bankers", "full_card", "correct_score", "diamond")
+PICK_KEYS = ("match_id", "league", "kickoff_utc", "home", "away", "market", "side", "pick",
+             "prob", "fair_odds", "tier", "status", "score")
+
+
+def day_categories(c: pd.DataFrame, prim_day: pd.DataFrame) -> dict[str, pd.DataFrame]:
+    """The five tip categories for one day's candidates (and that day's forecasts)."""
+    return {"top3": tp.top3(c), "bankers": tp.bankers(c), "full_card": tp.full_card(c),
+            "correct_score": tp.correct_scores(prim_day), "diamond": tp.diamond(c)}
+
+
+def _plain(v: object) -> object:
+    """JSON-safe value: NaN becomes None, numpy scalars become Python ones."""
+    if hasattr(v, "item"):
+        v = v.item()
+    if isinstance(v, float) and math.isnan(v):
+        return None
+    return v
+
+
+def history_picks(df: pd.DataFrame, results: pd.DataFrame,
+                  scores: dict[str, str]) -> list[dict]:
+    """Settled picks with only the fields the history page shows."""
+    if df.empty:
+        return []
+    st = tp.settle(df, results)
+    recs = _records(st)
+    kick = pd.to_datetime(st["kickoff_utc"], utc=True).dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = []
+    for r, side, k in zip(recs, st["side"], kick, strict=True):
+        r = {**r, "side": side, "kickoff_utc": k, "score": scores.get(r["match_id"])}
+        out.append({key: _plain(r.get(key)) for key in PICK_KEYS})
+    return out
+
+
+def history_day(c: pd.DataFrame, prim_day: pd.DataFrame, results: pd.DataFrame,
+                scores: dict[str, str], day: date) -> dict:
+    """One day's entry: rule, replayed flag, the five categories and the accumulators."""
+    cats = day_categories(c, prim_day)
+    out: dict = {"rule": HISTORY_RULE, "replayed": day < LIVE_RULES_FROM}
+    for k in CATEGORIES:
+        out[k] = history_picks(cats[k], results, scores)
+    out["accumulators"] = [
+        {"name": cp["name"], "prob": round(cp["prob"], 3), "fair_odds": cp["fair_odds"],
+         "status": tp.settle_coupon(cp, results),
+         "legs": history_picks(pd.DataFrame(cp["legs"]), results, scores)}
+        for cp in tp.accumulators(c)]
+    return out
+
+
+def _fill_pending(picks: list[dict], results: pd.DataFrame, scores: dict[str, str]) -> None:
+    wait = [p for p in picks if p["status"] == "pending"]
+    if not wait:
+        return
+    st = tp.settle(pd.DataFrame(wait)[["match_id", "market", "side"]], results)["status"]
+    for p, s in zip(wait, st, strict=True):
+        p["status"] = s
+        p["score"] = scores.get(p["match_id"], p.get("score"))
+
+
+def update_history(hist: dict | None, cand: pd.DataFrame, prim_k: pd.DataFrame,
+                   results: pd.DataFrame, scores: dict[str, str], today: date,
+                   now: pd.Timestamp) -> dict:
+    """Add each finished Juba day not stored yet; fill results for stored pending picks.
+
+    `cand` and `prim_k` need a `day` column (Juba date). Stored picks are never chosen
+    again, so a later rule change cannot rewrite the past."""
+    days: dict = copy.deepcopy((hist or {}).get("days", {}))
+    for entry in days.values():
+        for k in CATEGORIES:
+            _fill_pending(entry.get(k, []), results, scores)
+        for acc in entry.get("accumulators", []):
+            _fill_pending(acc["legs"], results, scores)
+            if acc["status"] == "pending":
+                acc["status"] = tp.settle_coupon(acc, results)
+    for d, c in cand.groupby("day"):
+        key = str(d)
+        if d < HISTORY_START or d >= today or key in days:
+            continue
+        entry = history_day(c, prim_k[prim_k["day"] == d], results, scores, d)
+        if entry["accumulators"] or any(entry[k] for k in CATEGORIES):
+            days[key] = entry
+    days = dict(sorted(days.items()))
+    keys = list(days)
+    return {"v": 1, "generated_utc": now.isoformat(),
+            "first_day": keys[0] if keys else None, "last_day": keys[-1] if keys else None,
+            "live_rules_from": str(LIVE_RULES_FROM), "rules": dict(HISTORY_RULES),
+            "days": days}
+
+
+def record_from_history(hist: dict) -> dict[str, dict[str, int]]:
+    """Won, lost and pending per category (accumulators by lower-case name)."""
+    record: dict[str, dict[str, int]] = {}
+    for entry in hist["days"].values():
+        for k in CATEGORIES:
+            r = record.setdefault(k, {"won": 0, "lost": 0, "pending": 0})
+            for p in entry.get(k, []):
+                r[p["status"]] += 1
+        for acc in entry.get("accumulators", []):
+            r = record.setdefault(acc["name"].lower(), {"won": 0, "lost": 0, "pending": 0})
+            r[acc["status"]] += 1
+    return record
+
+
+def write_history(hist: dict, path: Path) -> None:
+    """Compact JSON with one day per line, so a daily diff shows only the changed days."""
+    head = json.dumps({k: v for k, v in hist.items() if k != "days"}, separators=(",", ":"))
+    items = list(hist["days"].items())
+    lines = [head[:-1] + ',"days":{']
+    for i, (k, v) in enumerate(items):
+        lines.append(json.dumps(k) + ":" + json.dumps(v, separators=(",", ":"))
+                     + ("," if i < len(items) - 1 else ""))
+    lines.append("}}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def _records(df: pd.DataFrame, why: dict | None = None) -> list[dict]:
