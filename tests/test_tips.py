@@ -1,4 +1,6 @@
+import copy
 import json
+from datetime import date
 
 import pandas as pd
 import pytest
@@ -189,3 +191,151 @@ def test_scorecard_counts_and_scores(cand):
     assert (b["won"], b["lost"], b["pending"]) == (1, 1, 1)     # m4 won, m1 lost, m2 waiting
     assert b["expected"] == pytest.approx(0.80 + 0.70)          # settled picks only
     assert {p["match_id"]: p["score"] for p in b["picks"]}["m4"] == "2-0"
+
+
+# Tip history (data/tips/tips_history.json): one frozen entry per finished Juba day.
+NOW = pd.Timestamp("2026-12-17T06:46:00Z")
+NO_RESULTS = pd.DataFrame(columns=["match_id", "home_goals", "away_goals"])
+
+
+def _hist_inputs(c, kicks=None):
+    """Candidates with a Juba `day` column, plus an empty correct-score frame."""
+    c = c.copy()
+    if kicks:
+        c["kickoff_utc"] = c["match_id"].map(kicks).fillna(c["kickoff_utc"])
+    c["kickoff_utc"] = pd.to_datetime(c["kickoff_utc"], utc=True)
+    c["day"] = c["kickoff_utc"].dt.tz_convert("Africa/Juba").dt.date
+    pk = pd.DataFrame(columns=["match_id", "league", "kickoff_utc", "home_id", "away_id",
+                               "top_scorelines", "day"])
+    return c, pk
+
+
+def test_history_writes_only_finished_juba_days(cand):
+    mt = _make_tips()
+    # 21:30 UTC is 23:30 in Juba (16 Dec); 22:30 UTC is 00:30 in Juba (17 Dec, today)
+    c, pk = _hist_inputs(cand, {"m1": "2026-12-16 21:30", "m4": "2026-12-16 21:30",
+                                "m2": "2026-12-16 22:30", "m3": "2026-12-16 22:30"})
+    h = mt.update_history(None, c, pk, NO_RESULTS, {}, date(2026, 12, 17), NOW)
+    assert list(h["days"]) == ["2026-12-16"]
+    assert h["first_day"] == h["last_day"] == "2026-12-16"
+    assert {p["match_id"] for p in h["days"]["2026-12-16"]["bankers"]} == {"m1", "m4"}
+
+
+def test_history_replayed_flag(cand):
+    mt = _make_tips()
+    late = cand.assign(match_id=cand["match_id"] + "b", kickoff_utc="2026-11-22 15:00")
+    c, pk = _hist_inputs(pd.concat([cand.assign(kickoff_utc="2026-11-21 15:00"), late],
+                                   ignore_index=True))
+    h = mt.update_history(None, c, pk, NO_RESULTS, {}, date(2026, 11, 25), NOW)
+    assert h["days"]["2026-11-21"]["replayed"] is True
+    assert h["days"]["2026-11-22"]["replayed"] is False
+    assert h["days"]["2026-11-22"]["rule"] == "tips_v3"
+    assert h["live_rules_from"] == "2026-11-22"
+
+
+def test_history_freezes_stored_days(cand, monkeypatch):
+    mt = _make_tips()
+    c, pk = _hist_inputs(cand)
+    h1 = mt.update_history(None, c, pk, NO_RESULTS, {}, date(2026, 11, 25), NOW)
+    monkeypatch.setattr(mt, "day_categories",
+                        lambda c, p: {k: c.iloc[0:0] for k in mt.CATEGORIES})
+    h2 = mt.update_history(copy.deepcopy(h1), c, pk, NO_RESULTS, {}, date(2026, 11, 25), NOW)
+    assert h2["days"] == h1["days"]
+    assert h1["days"]["2026-11-22"]["bankers"]                   # not empty to begin with
+
+
+def test_history_fills_pending_only(cand):
+    mt = _make_tips()
+    c, pk = _hist_inputs(cand)
+    today = date(2026, 11, 25)
+    h1 = mt.update_history(None, c, pk, NO_RESULTS, {}, today, NOW)
+    assert {p["status"] for p in h1["days"]["2026-11-22"]["bankers"]} == {"pending"}
+    res = pd.DataFrame([{"match_id": "m4", "home_goals": 2, "away_goals": 0},
+                        {"match_id": "m1", "home_goals": 0, "away_goals": 1}])
+    h2 = mt.update_history(copy.deepcopy(h1), c, pk, res, mt.score_text(res), today, NOW)
+    b = {p["match_id"]: p for p in h2["days"]["2026-11-22"]["bankers"]}
+    assert (b["m4"]["status"], b["m4"]["score"]) == ("won", "2-0")
+    assert (b["m1"]["status"], b["m1"]["score"]) == ("lost", "0-1")
+    res2 = pd.DataFrame([{"match_id": "m4", "home_goals": 2, "away_goals": 0},
+                         {"match_id": "m1", "home_goals": 3, "away_goals": 0}])
+    h3 = mt.update_history(copy.deepcopy(h2), c, pk, res2, mt.score_text(res2), today, NOW)
+    b3 = {p["match_id"]: p for p in h3["days"]["2026-11-22"]["bankers"]}
+    assert (b3["m1"]["status"], b3["m1"]["score"]) == ("lost", "0-1")   # settled stays put
+
+
+def test_history_no_result_stays_pending(cand):
+    mt = _make_tips()
+    games = pd.DataFrame([{"game_id": "g9", "league": "ACB", "tip_utc": "2026-11-22 18:00",
+                           "home_name": "X", "away_name": "Y", "p_home": 0.90}])
+    both = pd.concat([cand, tp.basketball_candidates(games, 0.74, 0.60)], ignore_index=True)
+    c, pk = _hist_inputs(both)
+    res = pd.DataFrame([{"match_id": "m4", "home_goals": 2, "away_goals": 0},
+                        {"match_id": "g9", "home_pts": 80, "away_pts": 80}])
+    h = mt.update_history(None, c, pk, res, mt.score_text(res), date(2026, 11, 25), NOW)
+    day = h["days"]["2026-11-22"]
+    picks = {p["match_id"]: p for k in mt.CATEGORIES for p in day[k]}
+    assert (picks["m2"]["status"], picks["m2"]["score"]) == ("pending", None)  # no result row
+    assert picks["g9"]["status"] == "pending"                                  # a tie
+    assert picks["m4"]["status"] == "won"
+
+
+def test_history_pick_fields(cand):
+    mt = _make_tips()
+    c, pk = _hist_inputs(cand)
+    h = mt.update_history(None, c, pk, NO_RESULTS, {}, date(2026, 11, 25), NOW)
+    pick = h["days"]["2026-11-22"]["bankers"][0]
+    assert set(pick) == {"match_id", "league", "kickoff_utc", "home", "away", "market", "side",
+                         "pick", "prob", "fair_odds", "tier", "status", "score"}
+    assert pick["kickoff_utc"] == "2026-11-22T15:00:00Z"
+
+
+def test_record_from_history(cand):
+    mt = _make_tips()
+    c, pk = _hist_inputs(cand)
+    res = pd.DataFrame([{"match_id": "m4", "home_goals": 2, "away_goals": 0},
+                        {"match_id": "m1", "home_goals": 0, "away_goals": 1}])
+    h = mt.update_history(None, c, pk, res, mt.score_text(res), date(2026, 11, 25), NOW)
+    rec = mt.record_from_history(h)
+    assert rec["bankers"] == {"won": 1, "lost": 1, "pending": 1}
+    assert set(rec) >= set(mt.CATEGORIES)
+
+
+def test_write_history_one_day_per_line(cand, tmp_path):
+    mt = _make_tips()
+    late = cand.assign(match_id=cand["match_id"] + "b", kickoff_utc="2026-11-23 15:00")
+    c, pk = _hist_inputs(pd.concat([cand, late], ignore_index=True))
+    h = mt.update_history(None, c, pk, NO_RESULTS, {}, date(2026, 11, 25), NOW)
+    mt.write_history(h, tmp_path / "h.json")
+    text = (tmp_path / "h.json").read_text()
+    assert json.loads(text) == h
+    assert sum(line.startswith('"2026-') for line in text.splitlines()) == len(h["days"]) == 2
+
+
+def test_history_moved_kickoff_stays_pending(cand):
+    """A postponed match keeps its id; its old day's pick must not settle from the replay."""
+    mt = _make_tips()
+    c, pk = _hist_inputs(cand)
+    h1 = mt.update_history(None, c, pk, NO_RESULTS, {}, date(2026, 11, 25), NOW)
+    assert "m4" in {p["match_id"] for p in h1["days"]["2026-11-22"]["bankers"]}
+    c2, pk2 = _hist_inputs(cand, {"m4": "2026-12-09 15:00"})          # moved 17 days later
+    res = pd.DataFrame([{"match_id": "m4", "home_goals": 2, "away_goals": 0}])
+    h2 = mt.update_history(copy.deepcopy(h1), c2, pk2, res, mt.score_text(res),
+                           date(2026, 12, 17), NOW)
+    old = {p["match_id"]: p for p in h2["days"]["2026-11-22"]["bankers"]}["m4"]
+    assert (old["status"], old["score"]) == ("pending", None)
+    new = {p["match_id"]: p for p in h2["days"]["2026-12-09"]["bankers"]}["m4"]
+    assert new["status"] == "won"
+    assert mt.record_from_history(h2)["bankers"]["won"] == 1         # counted once
+
+
+def test_read_history_bad_file(tmp_path, capsys):
+    mt = _make_tips()
+    p = tmp_path / "h.json"
+    assert mt.read_history(p) == (None, True)                        # no file yet: fine
+    p.write_text('{"v":1,"days":{"2026-11-22"', encoding="utf-8")    # cut off mid-write
+    assert mt.read_history(p) == (None, False)
+    p.write_text('{"v":1}', encoding="utf-8")                        # no days
+    assert mt.read_history(p) == (None, False)
+    p.write_text('{"v":1,"days":{}}', encoding="utf-8")
+    assert mt.read_history(p) == ({"v": 1, "days": {}}, True)
+    assert "unreadable" in capsys.readouterr().out

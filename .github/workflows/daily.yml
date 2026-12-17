@@ -132,7 +132,8 @@ jobs:
           fi
 
       - name: Tip products (free, Premium, coupons, Diamond); never blocks the run
-        # Reads the ledger only. Writes data/tips/tips.json and a copy for the Pages site.
+        # Reads the ledger only. Writes data/tips/tips.json, updates data/tips/tips_history.json
+        # (finished days, frozen once written) and copies tips.json for the Pages site.
         continue-on-error: true
         run: |
           uv run python scripts/make_tips.py --days 3
@@ -161,6 +162,7 @@ jobs:
           for path in ledger reports data/manual/answers.yaml data/manual/managers.csv \
                       app/data/ratings_history.csv data/shape/shape_v1.json \
                       data/shape/shape_v1_trial.json data/tips/tips.json \
+                      data/tips/tips_history.json \
                       data/xg_test/xg_test.json; do
             [ -e "$path" ] && git add "$path"
           done
@@ -194,6 +196,8 @@ jobs:
           python3 scripts/model_lab_refresh.py check "$RUNNER_TEMP/lab"
           # Tips page file (public picks only; written by the tips step above).
           if [ -f data/tips/tips.json ]; then cp data/tips/tips.json "$RUNNER_TEMP/lab/tips.json"; fi
+          # Tip history file (finished days only, frozen; written by the tips step above).
+          if [ -f data/tips/tips_history.json ]; then cp data/tips/tips_history.json "$RUNNER_TEMP/lab/tips_history.json"; fi
           # xG test file (hidden test, no verdict; written by the xG test step above).
           if [ -f data/xg_test/xg_test.json ]; then cp data/xg_test/xg_test.json "$RUNNER_TEMP/lab/xg_test.json"; fi
           export GIT_INDEX_FILE="$RUNNER_TEMP/lab.index"
