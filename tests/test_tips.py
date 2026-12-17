@@ -339,3 +339,34 @@ def test_read_history_bad_file(tmp_path, capsys):
     p.write_text('{"v":1,"days":{}}', encoding="utf-8")
     assert mt.read_history(p) == ({"v": 1, "days": {}}, True)
     assert "unreadable" in capsys.readouterr().out
+
+
+def _yellows(mid, p55, kick):
+    return {"match_id": mid, "league": "EPL", "kickoff_utc": kick, "home_id": "a", "away_id": "b",
+            "p_home": 0.4, "p_draw": 0.3, "p_away": 0.3, "p_yellows_over_5_5": p55,
+            "tiers": json.dumps({"rule": "tiers_v1", "1x2": "Low", "yellows_over_5_5": "Medium"})}
+
+
+def test_under_5_5_yellows_paused_from_19_dec():
+    # Lang, 17 Dec 2026 ("A and B together"): Under 5.5 yellow cards out of the tips for games
+    # from 19 Dec (Juba) until the cards test decides; earlier days keep their picks.
+    rows = [_yellows("before", 0.20, "2026-12-18 19:00"),     # 21:00 Juba on 18 Dec
+            _yellows("late18", 0.20, "2026-12-18 21:30"),     # 23:30 Juba on 18 Dec
+            _yellows("after", 0.20, "2026-12-18 22:30"),      # 00:30 Juba on 19 Dec
+            _yellows("over", 0.70, "2026-12-20 15:00")]       # the Over side stays
+    c = tp.candidates(pd.DataFrame(rows))
+    y = c[c["market"] == "yellows_over_5_5"].set_index("match_id")
+    assert set(y.index) == {"before", "late18", "over"}
+    assert y.loc["before", "side"] == "under" and y.loc["over", "side"] == "over"
+    assert set(c[c["market"] == "1x2"]["match_id"]) == {"before", "late18", "after", "over"}
+
+
+def test_history_rule_label_after_pause(cand):
+    mt = _make_tips()
+    c, pk = _hist_inputs(cand, {"m1": "2026-12-18 15:00", "m4": "2026-12-18 15:00",
+                                "m2": "2026-12-19 15:00", "m3": "2026-12-19 15:00"})
+    h = mt.update_history(None, c, pk, NO_RESULTS, {}, date(2026, 12, 20), NOW)
+    assert h["days"]["2026-12-18"]["rule"] == "tips_v3"
+    assert h["days"]["2026-12-19"]["rule"] == "tips_v3.1"
+    assert "Under 5.5 yellow cards" in h["rules"]["tips_v3.1"]
+    assert set(h["rules"]) == {"tips_v3", "tips_v3.1"}

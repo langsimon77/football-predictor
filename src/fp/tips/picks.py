@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass
+from datetime import date
 
 import numpy as np
 import pandas as pd
@@ -73,6 +74,24 @@ DEFAULT = Settings()
 TOP_EXCLUDED = {("bb_winner", "NBL")}
 
 
+# Paused picks: (market, side) -> first Juba match day without them (Lang, 17 Dec 2026, "A and
+# B together"). Under 5.5 yellow cards won 26 of 42 tips against 32.3 expected, and the cards
+# model ran low on 2026/27 (4.56 yellows a game against 4.20 forecast, 189 matches). Out of
+# every tip product until the pre-registered cards test decides. Earlier days keep the picks
+# they had, so the tip history stays as published. The forecasts themselves do not change.
+PAUSED_PICKS = {("yellows_over_5_5", "under"): date(2026, 12, 19)}
+JUBA = "Africa/Juba"
+
+
+def _not_paused(c: pd.DataFrame) -> pd.Series:
+    if c.empty:
+        return pd.Series(True, index=c.index)
+    day = pd.to_datetime(c["kickoff_utc"], utc=True).dt.tz_convert(JUBA).dt.date
+    starts = [PAUSED_PICKS.get((m, s)) for m, s in zip(c["market"], c["side"], strict=True)]
+    return pd.Series([f is None or d < f for f, d in zip(starts, day, strict=True)],
+                     index=c.index)
+
+
 def _top_ok(c: pd.DataFrame) -> pd.Series:
     return ~pd.Series([(m, lg) in TOP_EXCLUDED for m, lg in zip(c["market"], c["league"],
                                                                   strict=True)], index=c.index)
@@ -112,6 +131,7 @@ def candidates(forecasts: pd.DataFrame) -> pd.DataFrame:
                          "prob": float(v if over else 1 - v), "tier": tiers[market]})
     out = pd.DataFrame(rows, columns=["match_id", "league", "kickoff_utc", "home_id",
                                       "away_id", "market", "side", "pick", "prob", "tier"])
+    out = out[_not_paused(out)].reset_index(drop=True)
     out["fair_odds"] = (1 / out["prob"]).round(2)
     out["tier_rank"] = out["tier"].map(TIER_RANK).fillna(0).astype(int)
     return out

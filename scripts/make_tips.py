@@ -196,7 +196,14 @@ def reason(rec: dict, fc: dict, record: dict, bb: dict, prod: dict | None = None
 HISTORY_START = date(2026, 10, 9)        # first day with tip candidates
 LIVE_RULES_FROM = date(2026, 11, 22)     # first daily run under tips_v3; earlier days replayed
 HISTORY_RULE = "tips_v3"
-HISTORY_RULES = {"tips_v3": "football tiers_v1, basketball bb_tiers_v1"}
+HISTORY_RULES = {"tips_v3": "football tiers_v1, basketball bb_tiers_v1",
+                 "tips_v3.1": "tips_v3 with Under 5.5 yellow cards paused (from 19 Dec 2026)"}
+RULE_V31_FROM = min(tp.PAUSED_PICKS.values())   # first day under tips_v3.1
+
+
+def rule_for(day: date) -> str:
+    """The tip rule that chose a day's picks."""
+    return "tips_v3.1" if day >= RULE_V31_FROM else HISTORY_RULE
 CATEGORIES = ("top3", "bankers", "full_card", "correct_score", "diamond")
 PICK_KEYS = ("match_id", "league", "kickoff_utc", "home", "away", "market", "side", "pick",
              "prob", "fair_odds", "tier", "status", "score")
@@ -236,7 +243,7 @@ def history_day(c: pd.DataFrame, prim_day: pd.DataFrame, results: pd.DataFrame,
                 scores: dict[str, str], day: date) -> dict:
     """One day's entry: rule, replayed flag, the five categories and the accumulators."""
     cats = day_categories(c, prim_day)
-    out: dict = {"rule": HISTORY_RULE, "replayed": day < LIVE_RULES_FROM}
+    out: dict = {"rule": rule_for(day), "replayed": day < LIVE_RULES_FROM}
     for k in CATEGORIES:
         out[k] = history_picks(cats[k], results, scores)
     out["accumulators"] = [
@@ -408,7 +415,7 @@ def main() -> None:
         prim_k[(pk >= now) & (pk < now + pd.Timedelta(days=args.days))])
     prod["accumulators"] = tp.accumulators(upcoming)
     out = {"generated_utc": now.isoformat(),
-           "rule": "tips_v3: football tiers_v1, basketball bb_tiers_v1",
+           "rule": rule_for(top_day or today) + ": " + HISTORY_RULES[rule_for(top_day or today)],
            "top3_day": str(top_day) if top_day is not None else None,
            "note": "Fair odds = 1 / model probability. Bet only if the bookmaker pays more.",
            **{k: _records(tp.settle(prod[k], results), why)
