@@ -5,7 +5,10 @@ Usage: python scripts/make_tips.py [--days N]
 Reads ledger/predictions.parquet (primary rows: the ones carrying tiers) and
 ledger/results.parquet. Writes data/tips/tips.json with:
   free, premium, diamond, coupons   for matches kicking off in the next N days
-  record                            won/lost count per product over settled picks
+  record                            won/lost count per product, summed from
+                                    data/tips/tips_history.json (finished Juba days only)
+and updates data/tips/tips_history.json: each finished Juba day's tips by category,
+chosen once and frozen; later runs only fill in results.
 Each pick has: match, league, kickoff (UTC), pick, model probability, fair odds,
 tier, status. Fair odds = 1 / probability; a bet has value only above them.
 """
@@ -382,25 +385,14 @@ def main() -> None:
                              "prob": round(c["prob"], 3)} for c in prod["accumulators"]],
            "basketball": basketball_card(bb_games, bbt, now, args.days),
            "tested": prec}
-    # Track record: replay every past day from the ledger, settled against results.
-    record = {}
+    # Tip history: every finished Juba day, frozen once written; the track record is its sum.
     cand["day"] = jday
     prim_k["day"] = prim_k["kickoff_utc"].dt.tz_convert(JUBA).dt.date
-    past = cand[kick < now]
-    for d, c in past.groupby("day"):
-        day = {"top3": tp.top3(c), "bankers": tp.bankers(c), "full_card": tp.full_card(c),
-               "diamond": tp.diamond(c),
-               "correct_score": tp.correct_scores(prim_k[(prim_k["day"] == d)
-                                                         & (prim_k["kickoff_utc"] < now)])}
-        for name, df in day.items():
-            st = tp.settle(df, results)["status"].value_counts()
-            r = record.setdefault(name, {"won": 0, "lost": 0, "pending": 0})
-            for s in r:
-                r[s] += int(st.get(s, 0))
-        for cp in tp.accumulators(c):
-            r = record.setdefault(cp["name"].lower(), {"won": 0, "lost": 0, "pending": 0})
-            r[tp.settle_coupon(cp, results)] += 1
-    out["record"] = record
+    hpath = ROOT / "data" / "tips" / "tips_history.json"
+    hist = update_history(json.loads(hpath.read_text(encoding="utf-8")) if hpath.exists()
+                          else None, cand, prim_k, results, score_text(results), today, now)
+    write_history(hist, hpath)
+    out["record"] = record_from_history(hist)
     # Yesterday's scorecard (Juba calendar day before today).
     yday = today - pd.Timedelta(days=1)
     out["yesterday"] = {"day": str(yday),
