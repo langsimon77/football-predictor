@@ -309,3 +309,33 @@ def test_write_history_one_day_per_line(cand, tmp_path):
     text = (tmp_path / "h.json").read_text()
     assert json.loads(text) == h
     assert sum(line.startswith('"2026-') for line in text.splitlines()) == len(h["days"]) == 2
+
+
+def test_history_moved_kickoff_stays_pending(cand):
+    """A postponed match keeps its id; its old day's pick must not settle from the replay."""
+    mt = _make_tips()
+    c, pk = _hist_inputs(cand)
+    h1 = mt.update_history(None, c, pk, NO_RESULTS, {}, date(2026, 11, 25), NOW)
+    assert "m4" in {p["match_id"] for p in h1["days"]["2026-11-22"]["bankers"]}
+    c2, pk2 = _hist_inputs(cand, {"m4": "2026-12-09 15:00"})          # moved 17 days later
+    res = pd.DataFrame([{"match_id": "m4", "home_goals": 2, "away_goals": 0}])
+    h2 = mt.update_history(copy.deepcopy(h1), c2, pk2, res, mt.score_text(res),
+                           date(2026, 12, 17), NOW)
+    old = {p["match_id"]: p for p in h2["days"]["2026-11-22"]["bankers"]}["m4"]
+    assert (old["status"], old["score"]) == ("pending", None)
+    new = {p["match_id"]: p for p in h2["days"]["2026-12-09"]["bankers"]}["m4"]
+    assert new["status"] == "won"
+    assert mt.record_from_history(h2)["bankers"]["won"] == 1         # counted once
+
+
+def test_read_history_bad_file(tmp_path, capsys):
+    mt = _make_tips()
+    p = tmp_path / "h.json"
+    assert mt.read_history(p) == (None, True)                        # no file yet: fine
+    p.write_text('{"v":1,"days":{"2026-11-22"', encoding="utf-8")    # cut off mid-write
+    assert mt.read_history(p) == (None, False)
+    p.write_text('{"v":1}', encoding="utf-8")                        # no days
+    assert mt.read_history(p) == (None, False)
+    p.write_text('{"v":1,"days":{}}', encoding="utf-8")
+    assert mt.read_history(p) == ({"v": 1, "days": {}}, True)
+    assert "unreadable" in capsys.readouterr().out

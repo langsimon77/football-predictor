@@ -247,8 +247,20 @@ def history_day(c: pd.DataFrame, prim_day: pd.DataFrame, results: pd.DataFrame,
     return out
 
 
-def _fill_pending(picks: list[dict], results: pd.DataFrame, scores: dict[str, str]) -> None:
-    wait = [p for p in picks if p["status"] == "pending"]
+MOVED = pd.Timedelta(hours=12)   # a kickoff moved by more than this is a different game day
+
+
+def _fill_pending(picks: list[dict], results: pd.DataFrame, scores: dict[str, str],
+                  kick_now: dict[str, pd.Timestamp] | None = None) -> None:
+    """Settle stored pending picks. A match whose kickoff has since moved (postponed and
+    played on another day) stays pending: its result belongs to the new day, not this one."""
+    kick_now = kick_now or {}
+
+    def same_game(p: dict) -> bool:
+        k = kick_now.get(p["match_id"])
+        return k is None or abs(k - pd.Timestamp(p["kickoff_utc"])) <= MOVED
+
+    wait = [p for p in picks if p["status"] == "pending" and same_game(p)]
     if not wait:
         return
     st = tp.settle(pd.DataFrame(wait)[["match_id", "market", "side"]], results)["status"]
@@ -265,13 +277,19 @@ def update_history(hist: dict | None, cand: pd.DataFrame, prim_k: pd.DataFrame,
     `cand` and `prim_k` need a `day` column (Juba date). Stored picks are never chosen
     again, so a later rule change cannot rewrite the past."""
     days: dict = copy.deepcopy((hist or {}).get("days", {}))
+    ko = pd.concat([cand[["match_id", "kickoff_utc"]], prim_k[["match_id", "kickoff_utc"]]],
+                   ignore_index=True)
+    kick_now = dict(zip(ko["match_id"], pd.to_datetime(ko["kickoff_utc"], utc=True),
+                        strict=True))
     for entry in days.values():
         for k in CATEGORIES:
-            _fill_pending(entry.get(k, []), results, scores)
+            _fill_pending(entry.get(k, []), results, scores, kick_now)
         for acc in entry.get("accumulators", []):
-            _fill_pending(acc["legs"], results, scores)
+            _fill_pending(acc["legs"], results, scores, kick_now)
             if acc["status"] == "pending":
-                acc["status"] = tp.settle_coupon(acc, results)
+                legs = [leg["status"] for leg in acc["legs"]]
+                acc["status"] = ("lost" if "lost" in legs else
+                                 "won" if legs and all(x == "won" for x in legs) else "pending")
     for d, c in cand.groupby("day"):
         key = str(d)
         if d < HISTORY_START or d >= today or key in days:
@@ -299,6 +317,21 @@ def record_from_history(hist: dict) -> dict[str, dict[str, int]]:
             r = record.setdefault(acc["name"].lower(), {"won": 0, "lost": 0, "pending": 0})
             r[acc["status"]] += 1
     return record
+
+
+def read_history(path: Path) -> tuple[dict | None, bool]:
+    """(stored history, ok). No file yet is ok; a file that does not parse is not."""
+    if not path.exists():
+        return None, True
+    try:
+        hist = json.loads(path.read_text(encoding="utf-8"))
+        if isinstance(hist, dict) and isinstance(hist.get("days"), dict):
+            return hist, True
+        err = "no days"
+    except (OSError, ValueError) as e:
+        err = str(e)
+    print(f"::warning::{path.name} unreadable ({err}); left as it is, record rebuilt in memory")
+    return None, False
 
 
 def write_history(hist: dict, path: Path) -> None:
@@ -389,9 +422,10 @@ def main() -> None:
     cand["day"] = jday
     prim_k["day"] = prim_k["kickoff_utc"].dt.tz_convert(JUBA).dt.date
     hpath = ROOT / "data" / "tips" / "tips_history.json"
-    hist = update_history(json.loads(hpath.read_text(encoding="utf-8")) if hpath.exists()
-                          else None, cand, prim_k, results, score_text(results), today, now)
-    write_history(hist, hpath)
+    stored, ok = read_history(hpath)
+    hist = update_history(stored, cand, prim_k, results, score_text(results), today, now)
+    if ok:      # never overwrite a stored file that did not parse; tips.json still updates
+        write_history(hist, hpath)
     out["record"] = record_from_history(hist)
     # Yesterday's scorecard (Juba calendar day before today).
     yday = today - pd.Timedelta(days=1)
