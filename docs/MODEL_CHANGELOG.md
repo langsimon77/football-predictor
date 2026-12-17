@@ -108,3 +108,20 @@ test used.
 
 Not a model change, but it affects what is scored: basketball results are now recorded the
 same day (this season's pages are fetched again when older than 3 hours).
+
+## 17 Dec 2026: Season level for the yellow-cards model (tested, not adopted)
+
+Why: in 2026/27 the cards model forecast too few yellow cards (189 EPL and La Liga matches
+with results to 14 Dec: 4.56 a game against 4.20 forecast). Lang approved one
+pre-registered test on 17 Dec 2026 ("A and B together").
+
+One candidate, pre-registered in `data/audit/preregistration_cards_level_2026_12.md` and
+tested once: scale each forecast's expected yellows by (A + c) / (F + c), from the same
+league and season's matches already played; c = 400 chosen on 2021/22 and 2022/23. Change in
+the log score of the total yellow cards, 95% interval: test seasons 2023/24 to 2025/26, four
+leagues, -0.0016 (-0.0038 to +0.0006); 2026/27 ledger -0.0043 (-0.0126 to +0.0033). The
+pooled interval is not wholly below zero, so it fails. Nothing changes.
+`reports/cards_level_test_2026_12.md`. Honest limit: the idea came from 2026/27.
+
+The pause of Under 5.5 yellow cards in the tips (`tips_v3.1`, from 19 Dec 2026) is separate
+and stays until Lang decides otherwise.
