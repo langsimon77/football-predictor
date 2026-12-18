@@ -1,12 +1,20 @@
 # Latest predictions
 
-Updated Thu 17 Dec 2026, 08:39 Juba time. Primary model: `dc_bayes_v1` (Bayesian Dixon-Coles with shots on target). Probabilities are locked and never edited. The range after the home-win chance is the model's 80% interval. Tier: how far to trust the home, draw, away forecast, then over 2.5 goals (High, Medium, Low; see `docs/LEARN.md` chapter 4).
+Updated Fri 18 Dec 2026, 07:56 Juba time. Primary model: `dc_bayes_v1` (Bayesian Dixon-Coles with shots on target). Probabilities are locked and never edited. The range after the home-win chance is the model's 80% interval. Tier: how far to trust the home, draw, away forecast, then over 2.5 goals (High, Medium, Low; see `docs/LEARN.md` chapter 4).
 
 ## Locked, not yet played
 
 | Kickoff (Juba) | Match | Home (80% range) | Draw | Away | Tier | Over 2.5 | BTTS | Exp. goals | Exp. corners | Exp. yellows | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| none | | | | | | | | | | | |
+| Sat 19 Dec 14:30 | Brentford v Newcastle | 44% (37% to 51%) | 25% | 31% | Low, Medium | 58% | 64% | 1.6 to 1.3 | 4.4 to 5.7 | 4.0 | shape_v1, unanswered_question, referee_unknown |
+| Sat 19 Dec 15:00 | Sevilla v Racing | 57% (47% to 66%) | 22% | 21% | Low, Medium | 68% | 68% | 2.1 to 1.3 | 6.1 to 4.3 | 4.5 | shape_v1, unanswered_question |
+| Sat 19 Dec 17:00 | Bournemouth v Coventry | 66% (57% to 75%) | 19% | 14% | Medium, Medium | 65% | 60% | 2.2 to 1.0 | 5.9 to 4.5 | 3.6 | shape_v1, unanswered_question, referee_unknown |
+| Sat 19 Dec 17:00 | Leeds v Fulham | 41% (35% to 48%) | 29% | 30% | Low, Medium | 41% | 50% | 1.3 to 1.1 | 4.8 to 5.2 | 3.8 | shape_v1, unanswered_question, referee_unknown |
+| Sat 19 Dec 17:00 | Man City v Hull | 72% (63% to 80%) | 18% | 11% | Medium, Medium | 63% | 55% | 2.3 to 0.9 | 6.2 to 4.2 | 3.5 | shape_v1, unanswered_question, referee_unknown |
+| Sat 19 Dec 17:15 | Valencia v Espanyol | 42% (36% to 49%) | 30% | 28% | Low, Medium | 37% | 47% | 1.2 to 1.0 | 4.8 to 4.7 | 4.8 | shape_v1, unanswered_question |
+| Sat 19 Dec 19:30 | Osasuna v Villarreal | 29% (23% to 34%) | 27% | 45% | Medium, Low | 51% | 58% | 1.2 to 1.5 | 4.0 to 5.6 | 4.7 | shape_v1, unanswered_question |
+| Sat 19 Dec 19:30 | Liverpool v Tottenham | 54% (48% to 61%) | 24% | 22% | Medium, Medium | 57% | 60% | 1.8 to 1.1 | 5.4 to 5.5 | 3.8 | shape_v1, unanswered_question, referee_unknown |
+| Sat 19 Dec 22:00 | Barcelona v Sociedad | 82% (76% to 87%) | 11% | 7% | Medium, Medium | 82% | 65% | 3.3 to 1.0 | 6.4 to 5.5 | 3.5 | shape_v1, unanswered_question |
 
 ## Scored so far
 

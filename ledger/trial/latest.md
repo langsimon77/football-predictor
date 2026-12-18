@@ -1,8 +1,8 @@
-# Leagues on trial: 2026-12-17 06:44 UTC
+# Leagues on trial: 2026-12-18 06:01 UTC
 
 Serie A and Ligue 1 in the background: locked and scored, not published (Lang, 13 Oct 2026). Markets: home, draw, away (with double chance) and yellows.
 
-- Matches locked so far: 164 (Ligue1 72, SerieA 92)
+- Matches locked so far: 167 (Ligue1 72, SerieA 95)
 - Results recorded: 162
 - Goals fix this month: home dispersion 1.060, away 0.972, rho -0.0177, stretch +0.0569
 - SerieA Bayesian model: fit passed

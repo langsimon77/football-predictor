@@ -2122,3 +2122,111 @@
   threat_out: false
   source: 'Issue #76'
   used_at_utc: 2026-12-13T04:54Z
+- question: EPL_2627_bournemouth_coventry:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_bournemouth_coventry:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_brentford_newcastle:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_brentford_newcastle:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_leeds_fulham:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_leeds_fulham:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_liverpool_tottenham:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_liverpool_tottenham:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_man_city_hull:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_man_city_hull:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: LaLiga_2627_barcelona_real_sociedad:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: LaLiga_2627_barcelona_real_sociedad:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: LaLiga_2627_osasuna_villarreal:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: LaLiga_2627_osasuna_villarreal:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: LaLiga_2627_sevilla_racing_santander:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: LaLiga_2627_sevilla_racing_santander:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: LaLiga_2627_valencia_espanyol:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
+- question: LaLiga_2627_valencia_espanyol:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #78'
+  used_at_utc: 2026-12-18T05:56Z
