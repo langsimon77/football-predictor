@@ -2230,3 +2230,99 @@
   threat_out: false
   source: 'Issue #78'
   used_at_utc: 2026-12-18T05:56Z
+- question: EPL_2627_arsenal_man_united:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: EPL_2627_arsenal_man_united:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: EPL_2627_brighton_ipswich:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: EPL_2627_brighton_ipswich:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: EPL_2627_nottm_forest_everton:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: EPL_2627_nottm_forest_everton:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: EPL_2627_sunderland_crystal_palace:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: EPL_2627_sunderland_crystal_palace:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: LaLiga_2627_alaves_elche:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: LaLiga_2627_alaves_elche:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: LaLiga_2627_celta_vigo_atletico_madrid:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: LaLiga_2627_celta_vigo_atletico_madrid:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: LaLiga_2627_deportivo_la_coruna_real_madrid:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: LaLiga_2627_deportivo_la_coruna_real_madrid:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: LaLiga_2627_rayo_vallecano_malaga:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
+- question: LaLiga_2627_rayo_vallecano_malaga:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #82'
+  used_at_utc: 2026-12-19T05:45Z
