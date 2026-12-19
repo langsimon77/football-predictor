@@ -1,0 +1,74 @@
+{
+ "as_of": "2026-12-19T05:54Z",
+ "end_date": "2027-06-07",
+ "arms": {
+  "dc_bayes_xg_joint_v1": {
+   "n": 551,
+   "mean_change": 1.4479387728184547e-05,
+   "by_league": {
+    "EPL": {
+     "n": 140,
+     "mean_change": -0.0008746151875586224
+    },
+    "LaLiga": {
+     "n": 152,
+     "mean_change": -0.00022797437544380445
+    },
+    "SerieA": {
+     "n": 142,
+     "mean_change": -0.0005757546116438177
+    },
+    "Ligue1": {
+     "n": 117,
+     "mean_change": 0.0021096882804898906
+    }
+   },
+   "dropped": 0
+  },
+  "dc_bayes_xg_blend_v1": {
+   "n": 551,
+   "mean_change": 0.0011349269858921334,
+   "by_league": {
+    "EPL": {
+     "n": 140,
+     "mean_change": 0.002750097894755321
+    },
+    "LaLiga": {
+     "n": 152,
+     "mean_change": 0.0005621974333209844
+    },
+    "SerieA": {
+     "n": 142,
+     "mean_change": 0.0018768726709631814
+    },
+    "Ligue1": {
+     "n": 117,
+     "mean_change": -0.0009541783348781272
+    }
+   },
+   "dropped": 0
+  }
+ },
+ "dropped": 0,
+ "parts": {
+  "A": {
+   "n": 419,
+   "mean_change": {
+    "joint": 0.0005474748762448479,
+    "blend": 0.0009231228686364868
+   }
+  },
+  "B": {
+   "n": 132,
+   "mean_change": {
+    "joint": -0.001677377503851224,
+    "blend": 0.0018072446005142236
+   }
+  }
+ },
+ "fits": {
+  "last_run_utc": "2026-12-19T05:51Z",
+  "joint_ok": true,
+  "blend_ok": true
+ }
+}
