@@ -2326,3 +2326,27 @@
   threat_out: false
   source: 'Issue #82'
   used_at_utc: 2026-12-19T05:45Z
+- question: EPL_2627_chelsea_aston_villa:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #83'
+  used_at_utc: 2026-12-20T05:40Z
+- question: EPL_2627_chelsea_aston_villa:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #83'
+  used_at_utc: 2026-12-20T05:40Z
+- question: LaLiga_2627_athletic_bilbao_real_betis:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #83'
+  used_at_utc: 2026-12-20T05:40Z
+- question: LaLiga_2627_athletic_bilbao_real_betis:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #83'
+  used_at_utc: 2026-12-20T05:40Z
