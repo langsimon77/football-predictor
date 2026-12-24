@@ -1,45 +1,10 @@
 {
-  "generated_utc": "2026-12-23T06:41:09.138509+00:00",
+  "generated_utc": "2026-12-24T06:53:31.877182+00:00",
   "rule": "tips_v3.1: tips_v3 with Under 5.5 yellow cards paused (from 19 Dec 2026)",
-  "top3_day": "2026-12-23",
+  "top3_day": "2026-12-24",
   "note": "Fair odds = 1 / model probability. Bet only if the bookmaker pays more.",
-  "top3": [
-    {
-      "match_id": "NBL_202627_melbourne_united_cairns_taipans_2",
-      "league": "NBL",
-      "kickoff_utc": "2026-12-23 09:00:00+00:00",
-      "home_id": "Melbourne United",
-      "away_id": "Cairns Taipans",
-      "market": "bb_winner",
-      "pick": "Melbourne United to win (overtime counts)",
-      "prob": 0.784,
-      "fair_odds": 1.28,
-      "tier": "High",
-      "status": "pending",
-      "home": "Melbourne United",
-      "away": "Cairns Taipans",
-      "sport": "basketball",
-      "reason": "Our model gives this 78 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%)."
-    }
-  ],
+  "top3": [],
   "bankers": [
-    {
-      "match_id": "NBL_202627_melbourne_united_cairns_taipans_2",
-      "league": "NBL",
-      "kickoff_utc": "2026-12-23 09:00:00+00:00",
-      "home_id": "Melbourne United",
-      "away_id": "Cairns Taipans",
-      "market": "bb_winner",
-      "pick": "Melbourne United to win (overtime counts)",
-      "prob": 0.784,
-      "fair_odds": 1.28,
-      "tier": "High",
-      "status": "pending",
-      "home": "Melbourne United",
-      "away": "Cairns Taipans",
-      "sport": "basketball",
-      "reason": "Our model gives this 78 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%)."
-    },
     {
       "match_id": "NBL_202627_sydney_kings_illawarra_hawks_2",
       "league": "NBL",
@@ -60,23 +25,6 @@
   ],
   "full_card": [
     {
-      "match_id": "NBL_202627_melbourne_united_cairns_taipans_2",
-      "league": "NBL",
-      "kickoff_utc": "2026-12-23 09:00:00+00:00",
-      "home_id": "Melbourne United",
-      "away_id": "Cairns Taipans",
-      "market": "bb_winner",
-      "pick": "Melbourne United to win (overtime counts)",
-      "prob": 0.784,
-      "fair_odds": 1.28,
-      "tier": "High",
-      "status": "pending",
-      "home": "Melbourne United",
-      "away": "Cairns Taipans",
-      "sport": "basketball",
-      "reason": "Our model gives this 78 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%)."
-    },
-    {
       "match_id": "NBL_202627_sydney_kings_illawarra_hawks_2",
       "league": "NBL",
       "kickoff_utc": "2026-12-25 08:30:00+00:00",
@@ -92,23 +40,29 @@
       "away": "Illawarra Hawks",
       "sport": "basketball",
       "reason": "Our model gives this 77 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%)."
+    },
+    {
+      "match_id": "NBL_202627_illawarra_hawks_new_zealand_breakers_1",
+      "league": "NBL",
+      "kickoff_utc": "2026-12-27 04:00:00+00:00",
+      "home_id": "Illawarra Hawks",
+      "away_id": "New Zealand Breakers",
+      "market": "bb_winner",
+      "pick": "Illawarra Hawks to win (overtime counts)",
+      "prob": 0.613,
+      "fair_odds": 1.63,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Illawarra Hawks",
+      "away": "New Zealand Breakers",
+      "sport": "basketball",
+      "reason": "Our model gives this 61 in 100. Tested: Medium-tier NBL winner picks won 67% of 187 games (promised 66%)."
     }
   ],
   "correct_score": [],
   "diamond": [],
   "accumulators": [],
   "basketball": [
-    {
-      "league": "NBL",
-      "kickoff_utc": "2026-12-23 09:00:00+00:00",
-      "date": "2026-12-23",
-      "home": "Melbourne United",
-      "away": "Cairns Taipans",
-      "match_id": "NBL_202627_melbourne_united_cairns_taipans_2",
-      "favourite": "Melbourne United",
-      "win_chance": 0.784,
-      "tier": "High"
-    },
     {
       "league": "NBL",
       "kickoff_utc": "2026-12-24 08:00:00+00:00",
@@ -180,6 +134,89 @@
       "match_id": "ABA_202627_b_u_bt_cluj_partizan",
       "margin": -12.3,
       "total": 173.8
+    },
+    {
+      "league": "NBL",
+      "kickoff_utc": "2026-12-26 08:30:00+00:00",
+      "date": "2026-12-26",
+      "home": "Tasmania JackJumpers",
+      "away": "South East Melbourne Phoenix",
+      "match_id": "NBL_202627_tasmania_jackjumpers_south_east_melbourne_phoenix_2",
+      "favourite": "Tasmania JackJumpers",
+      "win_chance": 0.587,
+      "tier": "Low"
+    },
+    {
+      "league": "ABA",
+      "kickoff_utc": null,
+      "date": "2026-12-26",
+      "home": "Borac \u010ca\u010dak",
+      "away": "Igokea",
+      "match_id": "ABA_202627_a_borac_cacak_igokea",
+      "margin": -2.0,
+      "total": 171.1
+    },
+    {
+      "league": "ABA",
+      "kickoff_utc": null,
+      "date": "2026-12-26",
+      "home": "Budu\u0107nost",
+      "away": "FMP",
+      "match_id": "ABA_202627_a_buducnost_fmp",
+      "margin": 24.8,
+      "total": 165.2
+    },
+    {
+      "league": "ABA",
+      "kickoff_utc": null,
+      "date": "2026-12-26",
+      "home": "Cedevita Olimpija",
+      "away": "\u0160iroki",
+      "match_id": "ABA_202627_a_cedevita_olimpija_siroki",
+      "margin": 12.1,
+      "total": 167.1
+    },
+    {
+      "league": "ABA",
+      "kickoff_utc": null,
+      "date": "2026-12-26",
+      "home": "Krka",
+      "away": "Cibona",
+      "match_id": "ABA_202627_a_krka_cibona",
+      "margin": 6.9,
+      "total": 166.1
+    },
+    {
+      "league": "ABA",
+      "kickoff_utc": null,
+      "date": "2026-12-26",
+      "home": "Slovan Bratislava",
+      "away": "Crvena zvezda",
+      "match_id": "ABA_202627_a_slovan_bratislava_crvena_zvezda",
+      "margin": -10.3,
+      "total": 170.0
+    },
+    {
+      "league": "NBL",
+      "kickoff_utc": "2026-12-27 04:00:00+00:00",
+      "date": "2026-12-27",
+      "home": "Illawarra Hawks",
+      "away": "New Zealand Breakers",
+      "match_id": "NBL_202627_illawarra_hawks_new_zealand_breakers_1",
+      "favourite": "Illawarra Hawks",
+      "win_chance": 0.613,
+      "tier": "Medium"
+    },
+    {
+      "league": "NBL",
+      "kickoff_utc": "2026-12-27 06:00:00+00:00",
+      "date": "2026-12-27",
+      "home": "Brisbane Bullets",
+      "away": "Cairns Taipans",
+      "match_id": "NBL_202627_brisbane_bullets_cairns_taipans_2",
+      "favourite": "Cairns Taipans",
+      "win_chance": 0.506,
+      "tier": "Low"
     }
   ],
   "tested": {
@@ -223,17 +260,17 @@
     "top3": {
       "won": 105,
       "lost": 30,
-      "pending": 4
+      "pending": 5
     },
     "bankers": {
       "won": 43,
       "lost": 13,
-      "pending": 6
+      "pending": 7
     },
     "full_card": {
       "won": 343,
       "lost": 124,
-      "pending": 12
+      "pending": 13
     },
     "correct_score": {
       "won": 17,
@@ -257,27 +294,27 @@
     }
   },
   "yesterday": {
-    "day": "2026-12-22",
+    "day": "2026-12-23",
     "note": "Today's tip rules applied to yesterday's forecasts, each locked before kickoff, settled against the results.",
     "categories": {
       "top3": {
         "picks": [
           {
-            "match_id": "NBL_202627_new_zealand_breakers_brisbane_bullets_2",
+            "match_id": "NBL_202627_melbourne_united_cairns_taipans_2",
             "league": "NBL",
-            "kickoff_utc": "2026-12-22 06:30:00+00:00",
-            "home_id": "New Zealand Breakers",
-            "away_id": "Brisbane Bullets",
+            "kickoff_utc": "2026-12-23 09:00:00+00:00",
+            "home_id": "Melbourne United",
+            "away_id": "Cairns Taipans",
             "market": "bb_winner",
-            "pick": "New Zealand Breakers to win (overtime counts)",
-            "prob": 0.665,
-            "fair_odds": 1.5,
-            "tier": "Medium",
+            "pick": "Melbourne United to win (overtime counts)",
+            "prob": 0.784,
+            "fair_odds": 1.28,
+            "tier": "High",
             "status": "pending",
-            "home": "New Zealand Breakers",
-            "away": "Brisbane Bullets",
+            "home": "Melbourne United",
+            "away": "Cairns Taipans",
             "sport": "basketball",
-            "reason": "Our model gives this 67 in 100. Tested: Medium-tier NBL winner picks won 67% of 187 games (promised 66%).",
+            "reason": "Our model gives this 78 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%).",
             "score": null
           }
         ],
@@ -287,30 +324,49 @@
         "expected": 0.0
       },
       "bankers": {
-        "picks": [],
+        "picks": [
+          {
+            "match_id": "NBL_202627_melbourne_united_cairns_taipans_2",
+            "league": "NBL",
+            "kickoff_utc": "2026-12-23 09:00:00+00:00",
+            "home_id": "Melbourne United",
+            "away_id": "Cairns Taipans",
+            "market": "bb_winner",
+            "pick": "Melbourne United to win (overtime counts)",
+            "prob": 0.784,
+            "fair_odds": 1.28,
+            "tier": "High",
+            "status": "pending",
+            "home": "Melbourne United",
+            "away": "Cairns Taipans",
+            "sport": "basketball",
+            "reason": "Our model gives this 78 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%).",
+            "score": null
+          }
+        ],
         "won": 0,
         "lost": 0,
-        "pending": 0,
+        "pending": 1,
         "expected": 0.0
       },
       "full_card": {
         "picks": [
           {
-            "match_id": "NBL_202627_new_zealand_breakers_brisbane_bullets_2",
+            "match_id": "NBL_202627_melbourne_united_cairns_taipans_2",
             "league": "NBL",
-            "kickoff_utc": "2026-12-22 06:30:00+00:00",
-            "home_id": "New Zealand Breakers",
-            "away_id": "Brisbane Bullets",
+            "kickoff_utc": "2026-12-23 09:00:00+00:00",
+            "home_id": "Melbourne United",
+            "away_id": "Cairns Taipans",
             "market": "bb_winner",
-            "pick": "New Zealand Breakers to win (overtime counts)",
-            "prob": 0.665,
-            "fair_odds": 1.5,
-            "tier": "Medium",
+            "pick": "Melbourne United to win (overtime counts)",
+            "prob": 0.784,
+            "fair_odds": 1.28,
+            "tier": "High",
             "status": "pending",
-            "home": "New Zealand Breakers",
-            "away": "Brisbane Bullets",
+            "home": "Melbourne United",
+            "away": "Cairns Taipans",
             "sport": "basketball",
-            "reason": "Our model gives this 67 in 100. Tested: Medium-tier NBL winner picks won 67% of 187 games (promised 66%).",
+            "reason": "Our model gives this 78 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%).",
             "score": null
           }
         ],

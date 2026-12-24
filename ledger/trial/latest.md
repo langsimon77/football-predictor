@@ -1,4 +1,4 @@
-# Leagues on trial: 2026-12-23 06:38 UTC
+# Leagues on trial: 2026-12-24 06:50 UTC
 
 Serie A and Ligue 1 in the background: locked and scored, not published (Lang, 13 Oct 2026). Markets: home, draw, away (with double chance) and yellows.
 
