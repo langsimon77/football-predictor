@@ -2350,3 +2350,87 @@
   threat_out: false
   source: 'Issue #83'
   used_at_utc: 2026-12-20T05:40Z
+- question: EPL_2627_aston_villa_leeds:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_aston_villa_leeds:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_everton_sunderland:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_everton_sunderland:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_fulham_brighton:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_fulham_brighton:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_hull_liverpool:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_hull_liverpool:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_ipswich_brentford:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_ipswich_brentford:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_newcastle_man_city:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_newcastle_man_city:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_tottenham_bournemouth:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_tottenham_bournemouth:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #99'
+  used_at_utc: 2026-12-25T06:59Z
