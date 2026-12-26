@@ -2434,3 +2434,39 @@
   threat_out: false
   source: 'Issue #99'
   used_at_utc: 2026-12-25T06:59Z
+- question: EPL_2627_coventry_chelsea:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #103'
+  used_at_utc: 2026-12-26T06:42Z
+- question: EPL_2627_coventry_chelsea:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #103'
+  used_at_utc: 2026-12-26T06:42Z
+- question: EPL_2627_crystal_palace_arsenal:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #103'
+  used_at_utc: 2026-12-26T06:42Z
+- question: EPL_2627_crystal_palace_arsenal:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #103'
+  used_at_utc: 2026-12-26T06:42Z
+- question: EPL_2627_man_united_nottm_forest:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #103'
+  used_at_utc: 2026-12-26T06:42Z
+- question: EPL_2627_man_united_nottm_forest:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #103'
+  used_at_utc: 2026-12-26T06:42Z
