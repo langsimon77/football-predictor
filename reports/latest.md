@@ -1,14 +1,14 @@
 # Latest predictions
 
-Updated Sun 27 Dec 2026, 08:36 Juba time. Primary model: `dc_bayes_v1` (Bayesian Dixon-Coles with shots on target). Probabilities are locked and never edited. The range after the home-win chance is the model's 80% interval. Tier: how far to trust the home, draw, away forecast, then over 2.5 goals (High, Medium, Low; see `docs/LEARN.md` chapter 4).
+Updated Mon 28 Dec 2026, 09:26 Juba time. Primary model: `dc_bayes_v1` (Bayesian Dixon-Coles with shots on target). Probabilities are locked and never edited. The range after the home-win chance is the model's 80% interval. Tier: how far to trust the home, draw, away forecast, then over 2.5 goals (High, Medium, Low; see `docs/LEARN.md` chapter 4).
 
 ## Locked, not yet played
 
 | Kickoff (Juba) | Match | Home (80% range) | Draw | Away | Tier | Over 2.5 | BTTS | Exp. goals | Exp. corners | Exp. yellows | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 27 Dec 16:00 | Coventry v Chelsea | 23% (16% to 31%) | 23% | 54% | Low, Medium | 66% | 67% | 1.3 to 2.0 | 3.9 to 6.0 | 4.2 | shape_v1, unanswered_question |
-| Sun 27 Dec 18:30 | Man United v Forest | 48% (41% to 55%) | 25% | 27% | Medium, Medium | 58% | 63% | 1.7 to 1.3 | 5.7 to 4.8 | 3.9 | shape_v1, unanswered_question |
-| Sun 27 Dec 21:00 | Palace v Arsenal | 17% (13% to 22%) | 24% | 59% | Medium, Low | 50% | 52% | 0.9 to 1.8 | 3.6 to 6.1 | 3.7 | shape_v1, unanswered_question |
+| Tue 29 Dec 21:30 | Tottenham v Brighton | 32% (26% to 38%) | 27% | 41% | Low, Low | 50% | 57% | 1.2 to 1.4 | 5.7 to 4.7 | 4.3 | shape_v1, unanswered_question, referee_unknown |
+| Tue 29 Dec 21:30 | Hull v Leeds | 32% (24% to 40%) | 28% | 40% | Low, Low | 46% | 54% | 1.2 to 1.3 | 4.4 to 5.2 | 4.5 | shape_v1, unanswered_question, referee_unknown |
+| Tue 29 Dec 22:15 | Everton v Man City | 23% (18% to 28%) | 25% | 52% | Medium, Low | 51% | 56% | 1.1 to 1.6 | 4.5 to 5.8 | 3.8 | shape_v1, unanswered_question, referee_unknown |
 
 ## Scored so far
 
