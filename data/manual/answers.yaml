@@ -2506,3 +2506,87 @@
   threat_out: false
   source: 'Issue #110'
   used_at_utc: 2026-12-28T07:26Z
+- question: EPL_2627_aston_villa_liverpool:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_aston_villa_liverpool:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_coventry_brentford:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_coventry_brentford:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_crystal_palace_bournemouth:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_crystal_palace_bournemouth:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_fulham_arsenal:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_fulham_arsenal:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_ipswich_chelsea:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_ipswich_chelsea:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_man_united_sunderland:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_man_united_sunderland:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_newcastle_nottm_forest:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
+- question: EPL_2627_newcastle_nottm_forest:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #114'
+  used_at_utc: 2026-12-29T07:41Z
