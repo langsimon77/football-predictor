@@ -2602,3 +2602,123 @@
   threat_out: false
   source: 'Issue #116'
   used_at_utc: 2026-12-31T07:24Z
+- question: EPL_2627_bournemouth_aston_villa:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_bournemouth_aston_villa:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_brentford_crystal_palace:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_brentford_crystal_palace:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_brighton_man_united:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_brighton_man_united:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_liverpool_coventry:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_liverpool_coventry:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_nottm_forest_fulham:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_nottm_forest_fulham:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_sunderland_hull:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: EPL_2627_sunderland_hull:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: LaLiga_2627_espanyol_barcelona:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: LaLiga_2627_espanyol_barcelona:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: LaLiga_2627_levante_valencia:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: LaLiga_2627_levante_valencia:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: LaLiga_2627_rayo_vallecano_atletico_madrid:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: LaLiga_2627_rayo_vallecano_atletico_madrid:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: LaLiga_2627_real_sociedad_osasuna:home
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
+- question: LaLiga_2627_real_sociedad_osasuna:away
+  status: unanswered
+  starters_out: 0
+  threat_out: false
+  source: 'Issue #117'
+  used_at_utc: 2027-01-01T07:40Z
