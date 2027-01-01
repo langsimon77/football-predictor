@@ -59,22 +59,22 @@ Any change to model structure, features, or code that affects forecasts is propo
 <!-- live-record:start -->
 ## Live record, 2026/27
 
-Updated by the monthly run on 02 Dec 2026 [V: ledger]. Home, draw, away; lower is better.
+Updated by the monthly run on 01 Jan 2027 [V: ledger]. Home, draw, away; lower is better.
 
 | forecast | matches | rps | log_loss |
 |---|---|---|---|
-| Published (Bayesian) | 136 | 0.2067 | 0.9968 |
-| Elo | 136 | 0.2056 | 0.9985 |
-| Base rates | 136 | 0.2347 | 1.0833 |
-| Stack (shadow) | 136 | 0.2063 | 0.9959 |
-| Market, Friday | 136 | 0.1994 | 0.9727 |
-| Market, closing | 136 | 0.1984 | 0.9684 |
+| Published (Bayesian) | 229 | 0.1957 | 0.9797 |
+| Elo | 229 | 0.1948 | 0.9796 |
+| Base rates | 229 | 0.2304 | 1.0867 |
+| Stack (shadow) | 229 | 0.1936 | 0.9738 |
+| Market, Friday | 229 | 0.1891 | 0.9589 |
+| Market, closing | 229 | 0.1879 | 0.9534 |
 
 Confidence tiers (published forecast):
 
 | tier | matches | promised | won |
 |---|---|---|---|
-| High | 4 | 0.6879 | 1.0000 |
-| Low | 74 | 0.4404 | 0.4189 |
-| Medium | 58 | 0.5510 | 0.5690 |
+| High | 5 | 0.7056 | 1.0000 |
+| Low | 125 | 0.4473 | 0.4480 |
+| Medium | 99 | 0.5604 | 0.5859 |
 <!-- live-record:end -->
