@@ -1,25 +1,59 @@
 {
-  "generated_utc": "2027-01-01T07:47:03.183574+00:00",
+  "generated_utc": "2027-01-02T07:18:34.942885+00:00",
   "rule": "tips_v3.1: tips_v3 with Under 5.5 yellow cards paused (from 19 Dec 2026)",
-  "top3_day": "2027-01-01",
+  "top3_day": "2027-01-02",
   "note": "Fair odds = 1 / model probability. Bet only if the bookmaker pays more.",
   "top3": [
     {
-      "match_id": "EPL_2627_leeds_everton",
+      "match_id": "EPL_2627_liverpool_coventry",
       "league": "EPL",
-      "kickoff_utc": "2027-01-01 20:00:00+00:00",
-      "home_id": "leeds",
-      "away_id": "everton",
-      "market": "over_3_5",
-      "pick": "Under 3.5 goals",
-      "prob": 0.789,
-      "fair_odds": 1.27,
+      "kickoff_utc": "2027-01-02 15:00:00+00:00",
+      "home_id": "liverpool",
+      "away_id": "coventry",
+      "market": "over_1_5",
+      "pick": "Over 1.5 goals",
+      "prob": 0.897,
+      "fair_odds": 1.11,
       "tier": "Medium",
       "status": "pending",
-      "home": "Leeds United",
-      "away": "Everton",
+      "home": "Liverpool",
+      "away": "Coventry City",
       "sport": "football",
-      "reason": "Our model gives this 79 in 100. Expected goals 1.4 v 1.0. Tested: Medium-tier over/under 3.5 goals picks won 73% of 778 (promised 74%), 2023/24 to 2025/26."
+      "reason": "Our model gives this 90 in 100. Expected goals 2.7 v 1.0. Tested: Medium-tier over/under 1.5 goals picks won 78% of 917 (promised 76%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "LaLiga_2627_espanyol_barcelona",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-02 20:00:00+00:00",
+      "home_id": "espanyol",
+      "away_id": "barcelona",
+      "market": "over_1_5",
+      "pick": "Over 1.5 goals",
+      "prob": 0.896,
+      "fair_odds": 1.12,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "sport": "football",
+      "reason": "Our model gives this 90 in 100. Expected goals 1.0 v 2.6. Tested: Medium-tier over/under 1.5 goals picks won 78% of 917 (promised 76%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "ACB_202627_real_madrid_baloncesto_club_baloncesto_canarias",
+      "league": "ACB",
+      "kickoff_utc": "2027-01-02 20:00:00+00:00",
+      "home_id": "Real Madrid",
+      "away_id": "La Laguna Tenerife",
+      "market": "bb_winner",
+      "pick": "Real Madrid to win (overtime counts)",
+      "prob": 0.862,
+      "fair_odds": 1.16,
+      "tier": "High",
+      "status": "pending",
+      "home": "Real Madrid",
+      "away": "La Laguna Tenerife",
+      "sport": "basketball",
+      "reason": "Our model gives this 86 in 100. Expected margin about 11 points. Tested: High-tier ACB winner picks won 80% of 245 games (promised 83%)."
     }
   ],
   "bankers": [
@@ -73,60 +107,26 @@
       "away": "Valencia",
       "sport": "basketball",
       "reason": "Our model gives this 79 in 100. Expected margin about 8 points. Tested: High-tier ACB winner picks won 80% of 245 games (promised 83%)."
+    },
+    {
+      "match_id": "NBL_202627_sydney_kings_tasmania_jackjumpers_1",
+      "league": "NBL",
+      "kickoff_utc": "2027-01-04 08:30:00+00:00",
+      "home_id": "Sydney Kings",
+      "away_id": "Tasmania JackJumpers",
+      "market": "bb_winner",
+      "pick": "Sydney Kings to win (overtime counts)",
+      "prob": 0.756,
+      "fair_odds": 1.32,
+      "tier": "High",
+      "status": "pending",
+      "home": "Sydney Kings",
+      "away": "Tasmania JackJumpers",
+      "sport": "basketball",
+      "reason": "Our model gives this 76 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%)."
     }
   ],
   "full_card": [
-    {
-      "match_id": "EPL_2627_leeds_everton",
-      "league": "EPL",
-      "kickoff_utc": "2027-01-01 20:00:00+00:00",
-      "home_id": "leeds",
-      "away_id": "everton",
-      "market": "over_3_5",
-      "pick": "Under 3.5 goals",
-      "prob": 0.789,
-      "fair_odds": 1.27,
-      "tier": "Medium",
-      "status": "pending",
-      "home": "Leeds United",
-      "away": "Everton",
-      "sport": "football",
-      "reason": "Our model gives this 79 in 100. Expected goals 1.4 v 1.0. Tested: Medium-tier over/under 3.5 goals picks won 73% of 778 (promised 74%), 2023/24 to 2025/26."
-    },
-    {
-      "match_id": "EPL_2627_leeds_everton",
-      "league": "EPL",
-      "kickoff_utc": "2027-01-01 20:00:00+00:00",
-      "home_id": "leeds",
-      "away_id": "everton",
-      "market": "corners_over_11_5",
-      "pick": "Under 11.5 corners",
-      "prob": 0.712,
-      "fair_odds": 1.4,
-      "tier": "Medium",
-      "status": "pending",
-      "home": "Leeds United",
-      "away": "Everton",
-      "sport": "football",
-      "reason": "Our model gives this 71 in 100. About 9.9 corners expected. Tested: Medium-tier corners over 11 5 picks won 73% of 1118 (promised 72%), 2023/24 to 2025/26."
-    },
-    {
-      "match_id": "NBL_202627_illawarra_hawks_cairns_taipans_2",
-      "league": "NBL",
-      "kickoff_utc": "2027-01-02 06:30:00+00:00",
-      "home_id": "Illawarra Hawks",
-      "away_id": "Cairns Taipans",
-      "market": "bb_winner",
-      "pick": "Illawarra Hawks to win (overtime counts)",
-      "prob": 0.664,
-      "fair_odds": 1.51,
-      "tier": "Medium",
-      "status": "pending",
-      "home": "Illawarra Hawks",
-      "away": "Cairns Taipans",
-      "sport": "basketball",
-      "reason": "Our model gives this 66 in 100. Tested: Medium-tier NBL winner picks won 67% of 187 games (promised 66%)."
-    },
     {
       "match_id": "NBL_202627_adelaide_36ers_south_east_melbourne_phoenix_2",
       "league": "NBL",
@@ -621,6 +621,108 @@
       "reason": "Our model gives this 60 in 100. Expected margin about 3 points. Tested: Medium-tier ACB winner picks won 68% of 214 games (promised 67%)."
     },
     {
+      "match_id": "LaLiga_2627_villarreal_sevilla",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 13:00:00+00:00",
+      "home_id": "villarreal",
+      "away_id": "sevilla",
+      "market": "over_1_5",
+      "pick": "Over 1.5 goals",
+      "prob": 0.811,
+      "fair_odds": 1.23,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "sport": "football",
+      "reason": "Our model gives this 81 in 100. Expected goals 1.8 v 1.1. Tested: Medium-tier over/under 1.5 goals picks won 78% of 917 (promised 76%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "LaLiga_2627_villarreal_sevilla",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 13:00:00+00:00",
+      "home_id": "villarreal",
+      "away_id": "sevilla",
+      "market": "corners_over_11_5",
+      "pick": "Under 11.5 corners",
+      "prob": 0.751,
+      "fair_odds": 1.33,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "sport": "football",
+      "reason": "Our model gives this 75 in 100. About 9.5 corners expected. Tested: Medium-tier corners over 11 5 picks won 73% of 1118 (promised 72%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "EPL_2627_chelsea_newcastle",
+      "league": "EPL",
+      "kickoff_utc": "2027-01-03 14:00:00+00:00",
+      "home_id": "chelsea",
+      "away_id": "newcastle",
+      "market": "over_1_5",
+      "pick": "Over 1.5 goals",
+      "prob": 0.871,
+      "fair_odds": 1.15,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "sport": "football",
+      "reason": "Our model gives this 87 in 100. Expected goals 2.0 v 1.4. Tested: Medium-tier over/under 1.5 goals picks won 78% of 917 (promised 76%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "EPL_2627_chelsea_newcastle",
+      "league": "EPL",
+      "kickoff_utc": "2027-01-03 14:00:00+00:00",
+      "home_id": "chelsea",
+      "away_id": "newcastle",
+      "market": "corners_over_8_5",
+      "pick": "Over 8.5 corners",
+      "prob": 0.693,
+      "fair_odds": 1.44,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "sport": "football",
+      "reason": "Our model gives this 69 in 100. About 10.2 corners expected. Tested: Medium-tier corners over 8 5 picks won 65% of 1113 (promised 65%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "LaLiga_2627_real_madrid_getafe",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 15:15:00+00:00",
+      "home_id": "real_madrid",
+      "away_id": "getafe",
+      "market": "over_1_5",
+      "pick": "Over 1.5 goals",
+      "prob": 0.827,
+      "fair_odds": 1.21,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "sport": "football",
+      "reason": "Our model gives this 83 in 100. Expected goals 2.5 v 0.5. Tested: Medium-tier over/under 1.5 goals picks won 78% of 917 (promised 76%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "LaLiga_2627_real_madrid_getafe",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 15:15:00+00:00",
+      "home_id": "real_madrid",
+      "away_id": "getafe",
+      "market": "1x2",
+      "pick": "Home win",
+      "prob": 0.812,
+      "fair_odds": 1.23,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "sport": "football",
+      "reason": "Our model gives this 81 in 100. Expected goals 2.5 v 0.5. Tested: Medium-tier result picks won 53% of 1050 (promised 52%), 2023/24 to 2025/26."
+    },
+    {
       "match_id": "ACB_202627_club_joventut_badalona_club_basquet_coruna",
       "league": "ACB",
       "kickoff_utc": "2027-01-03 16:00:00+00:00",
@@ -638,6 +740,40 @@
       "reason": "Our model gives this 88 in 100. Expected margin about 12 points. Tested: High-tier ACB winner picks won 80% of 245 games (promised 83%)."
     },
     {
+      "match_id": "EPL_2627_man_city_tottenham",
+      "league": "EPL",
+      "kickoff_utc": "2027-01-03 16:30:00+00:00",
+      "home_id": "man_city",
+      "away_id": "tottenham",
+      "market": "over_1_5",
+      "pick": "Over 1.5 goals",
+      "prob": 0.797,
+      "fair_odds": 1.25,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "sport": "football",
+      "reason": "Our model gives this 80 in 100. Expected goals 1.9 v 1.0. Tested: Medium-tier over/under 1.5 goals picks won 78% of 917 (promised 76%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "EPL_2627_man_city_tottenham",
+      "league": "EPL",
+      "kickoff_utc": "2027-01-03 16:30:00+00:00",
+      "home_id": "man_city",
+      "away_id": "tottenham",
+      "market": "corners_over_8_5",
+      "pick": "Over 8.5 corners",
+      "prob": 0.75,
+      "fair_odds": 1.33,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "sport": "football",
+      "reason": "Our model gives this 75 in 100. About 10.8 corners expected. Tested: Medium-tier corners over 8 5 picks won 65% of 1113 (promised 65%), 2023/24 to 2025/26."
+    },
+    {
       "match_id": "ACB_202627_basket_zaragoza_2002_basquet_manresa",
       "league": "ACB",
       "kickoff_utc": "2027-01-03 17:00:00+00:00",
@@ -653,9 +789,111 @@
       "away": "Kids&Us Manresa",
       "sport": "basketball",
       "reason": "Our model gives this 67 in 100. Expected margin about 4 points. Tested: Medium-tier ACB winner picks won 68% of 214 games (promised 67%)."
+    },
+    {
+      "match_id": "LaLiga_2627_racing_santander_athletic_bilbao",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 17:30:00+00:00",
+      "home_id": "racing_santander",
+      "away_id": "athletic_bilbao",
+      "market": "over_1_5",
+      "pick": "Over 1.5 goals",
+      "prob": 0.859,
+      "fair_odds": 1.16,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Racing Santander",
+      "away": "Athletic Club",
+      "sport": "football",
+      "reason": "Our model gives this 86 in 100. Expected goals 1.4 v 1.8. Tested: Medium-tier over/under 1.5 goals picks won 78% of 917 (promised 76%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "LaLiga_2627_racing_santander_athletic_bilbao",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 17:30:00+00:00",
+      "home_id": "racing_santander",
+      "away_id": "athletic_bilbao",
+      "market": "corners_over_8_5",
+      "pick": "Over 8.5 corners",
+      "prob": 0.785,
+      "fair_odds": 1.27,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Racing Santander",
+      "away": "Athletic Club",
+      "sport": "football",
+      "reason": "Our model gives this 79 in 100. About 11.3 corners expected. Tested: Medium-tier corners over 8 5 picks won 65% of 1113 (promised 65%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "LaLiga_2627_celta_vigo_deportivo_la_coruna",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 20:00:00+00:00",
+      "home_id": "celta_vigo",
+      "away_id": "deportivo_la_coruna",
+      "market": "corners_over_11_5",
+      "pick": "Under 11.5 corners",
+      "prob": 0.785,
+      "fair_odds": 1.27,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Celta Vigo",
+      "away": "Deportivo La Coru\u00f1a",
+      "sport": "football",
+      "reason": "Our model gives this 79 in 100. About 9.1 corners expected. Tested: Medium-tier corners over 11 5 picks won 73% of 1118 (promised 72%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "LaLiga_2627_celta_vigo_deportivo_la_coruna",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 20:00:00+00:00",
+      "home_id": "celta_vigo",
+      "away_id": "deportivo_la_coruna",
+      "market": "over_1_5",
+      "pick": "Over 1.5 goals",
+      "prob": 0.751,
+      "fair_odds": 1.33,
+      "tier": "Medium",
+      "status": "pending",
+      "home": "Celta Vigo",
+      "away": "Deportivo La Coru\u00f1a",
+      "sport": "football",
+      "reason": "Our model gives this 75 in 100. Expected goals 1.6 v 1.0. Tested: Medium-tier over/under 1.5 goals picks won 78% of 917 (promised 76%), 2023/24 to 2025/26."
+    },
+    {
+      "match_id": "NBL_202627_sydney_kings_tasmania_jackjumpers_1",
+      "league": "NBL",
+      "kickoff_utc": "2027-01-04 08:30:00+00:00",
+      "home_id": "Sydney Kings",
+      "away_id": "Tasmania JackJumpers",
+      "market": "bb_winner",
+      "pick": "Sydney Kings to win (overtime counts)",
+      "prob": 0.756,
+      "fair_odds": 1.32,
+      "tier": "High",
+      "status": "pending",
+      "home": "Sydney Kings",
+      "away": "Tasmania JackJumpers",
+      "sport": "basketball",
+      "reason": "Our model gives this 76 in 100. Tested: High-tier NBL winner picks won 71% of 55 games (promised 79%)."
     }
   ],
   "correct_score": [
+    {
+      "match_id": "LaLiga_2627_real_madrid_getafe",
+      "league": "LaLiga",
+      "kickoff_utc": "2027-01-03 15:15:00+00:00",
+      "home_id": "real_madrid",
+      "away_id": "getafe",
+      "market": "correct_score",
+      "pick": "Correct score 2-0",
+      "prob": 0.156,
+      "fair_odds": 6.39,
+      "tier": "Low",
+      "status": "pending",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "sport": "football",
+      "reason": "Our model gives this 16 in 100. Expected goals 2.5 v 0.5; this is the single likeliest score. Tested: the day's five likeliest scores came true 15% of 1604 times (promised 13%), 2023/24 to 2025/26."
+    },
     {
       "match_id": "LaLiga_2627_levante_valencia",
       "league": "LaLiga",
@@ -723,23 +961,6 @@
       "away": "Fulham",
       "sport": "football",
       "reason": "Our model gives this 15 in 100. Expected goals 1.4 v 1.1; this is the single likeliest score. Tested: the day's five likeliest scores came true 15% of 1604 times (promised 13%), 2023/24 to 2025/26."
-    },
-    {
-      "match_id": "EPL_2627_leeds_everton",
-      "league": "EPL",
-      "kickoff_utc": "2027-01-01 20:00:00+00:00",
-      "home_id": "leeds",
-      "away_id": "everton",
-      "market": "correct_score",
-      "pick": "Correct score 1-1",
-      "prob": 0.146,
-      "fair_odds": 6.84,
-      "tier": "Low",
-      "status": "pending",
-      "home": "Leeds United",
-      "away": "Everton",
-      "sport": "football",
-      "reason": "Our model gives this 15 in 100. Expected goals 1.4 v 1.0; this is the single likeliest score. Tested: the day's five likeliest scores came true 15% of 1604 times (promised 13%), 2023/24 to 2025/26."
     }
   ],
   "diamond": [
@@ -824,118 +1045,6 @@
   "basketball": [
     {
       "league": "NBL",
-      "kickoff_utc": "2027-01-01 08:30:00+00:00",
-      "date": "2027-01-01",
-      "home": "Tasmania JackJumpers",
-      "away": "Perth Wildcats",
-      "match_id": "NBL_202627_tasmania_jackjumpers_perth_wildcats_1",
-      "favourite": "Tasmania JackJumpers",
-      "win_chance": 0.534,
-      "tier": "Low"
-    },
-    {
-      "league": "ABA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "Borac \u010ca\u010dak",
-      "away": "Budu\u0107nost",
-      "match_id": "ABA_202627_a_borac_cacak_buducnost",
-      "margin": -21.0,
-      "total": 171.1
-    },
-    {
-      "league": "ABA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "Cedevita Olimpija",
-      "away": "Igokea",
-      "match_id": "ABA_202627_a_cedevita_olimpija_igokea",
-      "margin": 13.8,
-      "total": 164.7
-    },
-    {
-      "league": "ABA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "Cibona",
-      "away": "Crvena zvezda",
-      "match_id": "ABA_202627_a_cibona_crvena_zvezda",
-      "margin": -22.0,
-      "total": 178.5
-    },
-    {
-      "league": "ABA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "FMP",
-      "away": "Slovan Bratislava",
-      "match_id": "ABA_202627_a_fmp_slovan_bratislava",
-      "margin": -3.4,
-      "total": 153.8
-    },
-    {
-      "league": "ABA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "\u0160iroki",
-      "away": "Krka",
-      "match_id": "ABA_202627_a_siroki_krka",
-      "margin": 11.3,
-      "total": 161.7
-    },
-    {
-      "league": "LBA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "Maxima Roma",
-      "away": "Scafati",
-      "match_id": "LBA_202627_maxima_roma_scafati",
-      "margin": 14.0,
-      "total": 179.6
-    },
-    {
-      "league": "LBA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "Olimpia Milano",
-      "away": "Varese",
-      "match_id": "LBA_202627_olimpia_milano_varese",
-      "margin": 13.4,
-      "total": 172.6
-    },
-    {
-      "league": "LBA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "Reggio Emilia",
-      "away": "BC Roma",
-      "match_id": "LBA_202627_reggio_emilia_bc_roma",
-      "margin": 7.3,
-      "total": 177.2
-    },
-    {
-      "league": "LBA",
-      "kickoff_utc": "2027-01-01 23:00:00+00:00",
-      "date": "2027-01-02",
-      "home": "Trento",
-      "away": "Verona",
-      "match_id": "LBA_202627_trentino_verona",
-      "margin": 9.1,
-      "total": 173.6
-    },
-    {
-      "league": "NBL",
-      "kickoff_utc": "2027-01-02 06:30:00+00:00",
-      "date": "2027-01-02",
-      "home": "Illawarra Hawks",
-      "away": "Cairns Taipans",
-      "match_id": "NBL_202627_illawarra_hawks_cairns_taipans_2",
-      "favourite": "Illawarra Hawks",
-      "win_chance": 0.664,
-      "tier": "Medium"
-    },
-    {
-      "league": "NBL",
       "kickoff_utc": "2027-01-02 08:30:00+00:00",
       "date": "2027-01-02",
       "home": "Adelaide 36ers",
@@ -982,6 +1091,46 @@
       "margin": 11.4
     },
     {
+      "league": "LBA",
+      "kickoff_utc": "2027-01-02 23:00:00+00:00",
+      "date": "2027-01-03",
+      "home": "Reyer Venezia",
+      "away": "Udine",
+      "match_id": "LBA_202627_reyer_venezia_udine",
+      "margin": 11.2,
+      "total": 166.3
+    },
+    {
+      "league": "LBA",
+      "kickoff_utc": "2027-01-02 23:00:00+00:00",
+      "date": "2027-01-03",
+      "home": "Derthona Tortona",
+      "away": "Trieste",
+      "match_id": "LBA_202627_derthona_tortona_trieste",
+      "margin": 6.2,
+      "total": 176.3
+    },
+    {
+      "league": "LBA",
+      "kickoff_utc": "2027-01-02 23:00:00+00:00",
+      "date": "2027-01-03",
+      "home": "Cant\u00f9",
+      "away": "Treviso",
+      "match_id": "LBA_202627_cantu_treviso",
+      "margin": 0.3,
+      "total": 175.5
+    },
+    {
+      "league": "LBA",
+      "kickoff_utc": "2027-01-02 23:00:00+00:00",
+      "date": "2027-01-03",
+      "home": "Napoli",
+      "away": "Virtus Bologna",
+      "match_id": "LBA_202627_napoli_virtus_bologna",
+      "margin": -6.9,
+      "total": 174.7
+    },
+    {
       "league": "NBL",
       "kickoff_utc": "2027-01-03 04:00:00+00:00",
       "date": "2027-01-03",
@@ -989,7 +1138,7 @@
       "away": "Perth Wildcats",
       "match_id": "NBL_202627_new_zealand_breakers_perth_wildcats",
       "favourite": "Perth Wildcats",
-      "win_chance": 0.539,
+      "win_chance": 0.511,
       "tier": "Low"
     },
     {
@@ -1076,44 +1225,27 @@
       "margin": 2.4
     },
     {
-      "league": "LBA",
-      "kickoff_utc": null,
-      "date": "2027-01-03",
-      "home": "Cant\u00f9",
-      "away": "Treviso",
-      "match_id": "LBA_202627_cantu_treviso",
-      "margin": 0.3,
-      "total": 175.5
+      "league": "NBL",
+      "kickoff_utc": "2027-01-04 08:30:00+00:00",
+      "date": "2027-01-04",
+      "home": "Sydney Kings",
+      "away": "Tasmania JackJumpers",
+      "match_id": "NBL_202627_sydney_kings_tasmania_jackjumpers_1",
+      "favourite": "Sydney Kings",
+      "win_chance": 0.756,
+      "tier": "High"
     },
     {
-      "league": "LBA",
-      "kickoff_utc": null,
-      "date": "2027-01-03",
-      "home": "Derthona Tortona",
-      "away": "Trieste",
-      "match_id": "LBA_202627_derthona_tortona_trieste",
-      "margin": 6.2,
-      "total": 176.3
-    },
-    {
-      "league": "LBA",
-      "kickoff_utc": null,
-      "date": "2027-01-03",
-      "home": "Napoli",
-      "away": "Virtus Bologna",
-      "match_id": "LBA_202627_napoli_virtus_bologna",
-      "margin": -6.9,
-      "total": 174.7
-    },
-    {
-      "league": "LBA",
-      "kickoff_utc": null,
-      "date": "2027-01-03",
-      "home": "Reyer Venezia",
-      "away": "Udine",
-      "match_id": "LBA_202627_reyer_venezia_udine",
-      "margin": 11.2,
-      "total": 166.3
+      "league": "ACB",
+      "kickoff_utc": "2027-01-04 19:00:00+00:00",
+      "date": "2027-01-04",
+      "home": "Valencia",
+      "away": "Real Madrid",
+      "match_id": "ACB_202627_valencia_basket_real_madrid_baloncesto",
+      "favourite": "Valencia",
+      "win_chance": 0.513,
+      "tier": "Low",
+      "margin": 0.3
     }
   ],
   "tested": {
@@ -1156,7 +1288,7 @@
   "record": {
     "top3": {
       "won": 114,
-      "lost": 34,
+      "lost": 35,
       "pending": 5
     },
     "bankers": {
@@ -1166,12 +1298,12 @@
     },
     "full_card": {
       "won": 384,
-      "lost": 139,
-      "pending": 14
+      "lost": 140,
+      "pending": 15
     },
     "correct_score": {
       "won": 18,
-      "lost": 133,
+      "lost": 134,
       "pending": 0
     },
     "diamond": {
@@ -1191,15 +1323,34 @@
     }
   },
   "yesterday": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "note": "Today's tip rules applied to yesterday's forecasts, each locked before kickoff, settled against the results.",
     "categories": {
       "top3": {
-        "picks": [],
+        "picks": [
+          {
+            "match_id": "EPL_2627_leeds_everton",
+            "league": "EPL",
+            "kickoff_utc": "2027-01-01 20:00:00+00:00",
+            "home_id": "leeds",
+            "away_id": "everton",
+            "market": "over_3_5",
+            "pick": "Under 3.5 goals",
+            "prob": 0.789,
+            "fair_odds": 1.27,
+            "tier": "Medium",
+            "status": "lost",
+            "home": "Leeds United",
+            "away": "Everton",
+            "sport": "football",
+            "reason": "Our model gives this 79 in 100. Expected goals 1.4 v 1.0. Tested: Medium-tier over/under 3.5 goals picks won 73% of 778 (promised 74%), 2023/24 to 2025/26.",
+            "score": "3-1"
+          }
+        ],
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "pending": 0,
-        "expected": 0.0
+        "expected": 0.79
       },
       "bankers": {
         "picks": [],
@@ -1209,18 +1360,74 @@
         "expected": 0.0
       },
       "full_card": {
-        "picks": [],
+        "picks": [
+          {
+            "match_id": "EPL_2627_leeds_everton",
+            "league": "EPL",
+            "kickoff_utc": "2027-01-01 20:00:00+00:00",
+            "home_id": "leeds",
+            "away_id": "everton",
+            "market": "over_3_5",
+            "pick": "Under 3.5 goals",
+            "prob": 0.789,
+            "fair_odds": 1.27,
+            "tier": "Medium",
+            "status": "lost",
+            "home": "Leeds United",
+            "away": "Everton",
+            "sport": "football",
+            "reason": "Our model gives this 79 in 100. Expected goals 1.4 v 1.0. Tested: Medium-tier over/under 3.5 goals picks won 73% of 778 (promised 74%), 2023/24 to 2025/26.",
+            "score": "3-1"
+          },
+          {
+            "match_id": "EPL_2627_leeds_everton",
+            "league": "EPL",
+            "kickoff_utc": "2027-01-01 20:00:00+00:00",
+            "home_id": "leeds",
+            "away_id": "everton",
+            "market": "corners_over_11_5",
+            "pick": "Under 11.5 corners",
+            "prob": 0.712,
+            "fair_odds": 1.4,
+            "tier": "Medium",
+            "status": "pending",
+            "home": "Leeds United",
+            "away": "Everton",
+            "sport": "football",
+            "reason": "Our model gives this 71 in 100. About 9.9 corners expected. Tested: Medium-tier corners over 11 5 picks won 73% of 1118 (promised 72%), 2023/24 to 2025/26.",
+            "score": "3-1"
+          }
+        ],
         "won": 0,
-        "lost": 0,
-        "pending": 0,
-        "expected": 0.0
+        "lost": 1,
+        "pending": 1,
+        "expected": 0.79
       },
       "correct_score": {
-        "picks": [],
+        "picks": [
+          {
+            "match_id": "EPL_2627_leeds_everton",
+            "league": "EPL",
+            "kickoff_utc": "2027-01-01 20:00:00+00:00",
+            "home_id": "leeds",
+            "away_id": "everton",
+            "market": "correct_score",
+            "pick": "Correct score 1-1",
+            "prob": 0.146,
+            "fair_odds": 6.84,
+            "tier": "Low",
+            "status": "lost",
+            "home": "Leeds United",
+            "away": "Everton",
+            "sport": "football",
+            "reason": "Our model gives this 15 in 100. Expected goals 1.4 v 1.0; this is the single likeliest score. Tested: the day's five likeliest scores came true 15% of 1604 times (promised 13%), 2023/24 to 2025/26.",
+            "score": "3-1"
+          }
+        ],
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "pending": 0,
-        "expected": 0.0
+        "expected": 0.15
       },
       "diamond": {
         "picks": [],
